@@ -1,0 +1,2103 @@
+{
+ "meta": {
+  "date": "2026-12-01",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-11-30T18:00:00+00:00",
+  "end_utc": "2026-12-01T18:00:00+00:00",
+  "start_local": "2026-11-30T19:00:00+01:00",
+  "end_local": "2026-12-01T19:00:00+01:00",
+  "fwd_start_utc": "2026-12-01T18:00:00+00:00",
+  "fwd_end_utc": "2026-12-02T18:00:00+00:00",
+  "generated_utc": "2026-12-01T18:06:01.538108+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 48
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-11-30 19:00 CET",
+   "to_local": "2026-12-01 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "AUD",
+    "rank": 1,
+    "strength_pct": 0.422,
+    "intraday_peak": 0.503,
+    "intraday_trough": -0.052,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.05%, recovered 85%",
+    "own_releases": [
+     {
+      "title": "RBA Gov Bullock Speaks",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "polarity": "unscored",
+      "note": "AUD stronger by 0.121%, but no forecast to score the surprise against"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "RBA Gov Bullock Speaks",
+     "instrument": "AUD/NZD",
+     "sigma": 1.34
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 2,
+    "strength_pct": 0.151,
+    "intraday_peak": 0.151,
+    "intraday_trough": -0.245,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "JOLTS Job Openings +1 more",
+      "impact": "Medium",
+      "actual": "7.74M",
+      "forecast": "7.44M",
+      "polarity": "normal",
+      "note": "beat surprise -> USD stronger 0.205%"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "JOLTS Job Openings +1 more",
+     "instrument": "EUR/USD",
+     "sigma": -9.13
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.13,
+    "intraday_peak": 0.201,
+    "intraday_trough": -0.148,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.15%, recovered 80%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "NZD",
+    "rank": 4,
+    "strength_pct": 0.093,
+    "intraday_peak": 0.165,
+    "intraday_trough": -0.028,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "JOLTS Job Openings +1 more",
+     "instrument": "NZD/USD",
+     "sigma": -7.24
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 5,
+    "strength_pct": 0.027,
+    "intraday_peak": 0.162,
+    "intraday_trough": -0.04,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.16%, gave back 67%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "JOLTS Job Openings +1 more",
+     "instrument": "GBP/USD",
+     "sigma": -5.93
+    }
+   },
+   {
+    "ccy": "EUR",
+    "rank": 6,
+    "strength_pct": -0.0,
+    "intraday_peak": 0.168,
+    "intraday_trough": -0.037,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.17%, gave back 82%",
+    "own_releases": [
+     {
+      "title": "Core CPI Flash Estimate y/y +1 more",
+      "impact": "Medium",
+      "actual": "2.4%",
+      "forecast": "2.6%",
+      "polarity": "muted",
+      "note": "basket moved 0.012%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "JOLTS Job Openings +1 more",
+     "instrument": "EUR/USD",
+     "sigma": -9.13
+    }
+   },
+   {
+    "ccy": "CHF",
+    "rank": 7,
+    "strength_pct": -0.397,
+    "intraday_peak": 0.156,
+    "intraday_trough": -0.534,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.16%, gave back 80%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Core CPI Flash Estimate y/y +1 more",
+     "instrument": "NZD/CHF",
+     "sigma": -1.22
+    }
+   },
+   {
+    "ccy": "JPY",
+    "rank": 8,
+    "strength_pct": -0.426,
+    "intraday_peak": 0.048,
+    "intraday_trough": -0.426,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "Core CPI Flash Estimate y/y +1 more",
+     "instrument": "USD/JPY",
+     "sigma": -2.04
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": -0.151,
+    "from_EUR": -0.0,
+    "from_USD": -0.151,
+    "base_share": 0.0
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": -0.124,
+    "from_GBP": 0.027,
+    "from_USD": -0.151,
+    "base_share": 0.15
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": 0.271,
+    "from_AUD": 0.422,
+    "from_USD": -0.151,
+    "base_share": 0.74
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": -0.058,
+    "from_NZD": 0.093,
+    "from_USD": -0.151,
+    "base_share": 0.38
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": 0.576,
+    "from_USD": 0.151,
+    "from_JPY": 0.426,
+    "base_share": 0.26
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": 0.548,
+    "from_USD": 0.151,
+    "from_CHF": 0.397,
+    "base_share": 0.28
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.021,
+    "from_USD": 0.151,
+    "from_CAD": -0.13,
+    "base_share": 0.54
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": -0.027,
+    "from_EUR": -0.0,
+    "from_GBP": -0.027,
+    "base_share": 0.01
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": 0.425,
+    "from_EUR": -0.0,
+    "from_JPY": 0.426,
+    "base_share": 0.0
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": 0.397,
+    "from_EUR": -0.0,
+    "from_CHF": 0.397,
+    "base_share": 0.0
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": -0.422,
+    "from_EUR": -0.0,
+    "from_AUD": -0.422,
+    "base_share": 0.0
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.13,
+    "from_EUR": -0.0,
+    "from_CAD": -0.13,
+    "base_share": 0.0
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": -0.093,
+    "from_EUR": -0.0,
+    "from_NZD": -0.093,
+    "base_share": 0.0
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": 0.452,
+    "from_GBP": 0.027,
+    "from_JPY": 0.426,
+    "base_share": 0.06
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": 0.424,
+    "from_GBP": 0.027,
+    "from_CHF": 0.397,
+    "base_share": 0.06
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": -0.396,
+    "from_GBP": 0.027,
+    "from_AUD": -0.422,
+    "base_share": 0.06
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": -0.104,
+    "from_GBP": 0.027,
+    "from_CAD": -0.13,
+    "base_share": 0.17
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": -0.066,
+    "from_GBP": 0.027,
+    "from_NZD": -0.093,
+    "base_share": 0.22
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": 0.848,
+    "from_AUD": 0.422,
+    "from_JPY": 0.426,
+    "base_share": 0.5
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.819,
+    "from_AUD": 0.422,
+    "from_CHF": 0.397,
+    "base_share": 0.52
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": 0.292,
+    "from_AUD": 0.422,
+    "from_CAD": -0.13,
+    "base_share": 0.76
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": 0.329,
+    "from_AUD": 0.422,
+    "from_NZD": -0.093,
+    "base_share": 0.82
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": 0.518,
+    "from_NZD": 0.093,
+    "from_JPY": 0.426,
+    "base_share": 0.18
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": 0.49,
+    "from_NZD": 0.093,
+    "from_CHF": 0.397,
+    "base_share": 0.19
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": -0.037,
+    "from_NZD": 0.093,
+    "from_CAD": -0.13,
+    "base_share": 0.42
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": 0.556,
+    "from_CAD": 0.13,
+    "from_JPY": 0.426,
+    "base_share": 0.23
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": 0.527,
+    "from_CAD": 0.13,
+    "from_CHF": 0.397,
+    "base_share": 0.25
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": 0.029,
+    "from_CHF": -0.397,
+    "from_JPY": 0.426,
+    "base_share": 0.48
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": 0.484
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.173
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.149
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": 0.107
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": 0.031
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.0
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.452
+   },
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": -0.485
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.08592,
+    "chg_pips": -16.4,
+    "chg_pct": -0.151,
+    "range_pips": 72.9,
+    "close_in_range": 0.09,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.30156,
+    "chg_pips": -16.2,
+    "chg_pct": -0.124,
+    "range_pips": 81.5,
+    "close_in_range": 0.06,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.66292,
+    "chg_pips": 17.9,
+    "chg_pct": 0.271,
+    "range_pips": 53.9,
+    "close_in_range": 0.4,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.5423,
+    "chg_pips": -3.1,
+    "chg_pct": -0.057,
+    "range_pips": 31.3,
+    "close_in_range": 0.15,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 160.592,
+    "chg_pips": 92.3,
+    "chg_pct": 0.578,
+    "range_pips": 113.5,
+    "close_in_range": 1.0,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.84683,
+    "chg_pips": 46.3,
+    "chg_pct": 0.55,
+    "range_pips": 98.7,
+    "close_in_range": 0.87,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.42762,
+    "chg_pips": 2.8,
+    "chg_pct": 0.02,
+    "range_pips": 55.0,
+    "close_in_range": 0.72,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.91957,
+    "chg_pips": 36.4,
+    "chg_pct": 0.397,
+    "range_pips": 61.2,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 189.632,
+    "chg_pips": 5.7,
+    "chg_pct": 0.03,
+    "range_pips": 190.9,
+    "close_in_range": 0.49,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.22234,
+    "chg_pips": 40.2,
+    "chg_pct": 0.33,
+    "range_pips": 68.0,
+    "close_in_range": 0.82,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.83429,
+    "chg_pips": -2.1,
+    "chg_pct": -0.025,
+    "range_pips": 18.4,
+    "close_in_range": 0.15,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56137,
+    "chg_pips": 46.0,
+    "chg_pct": 0.826,
+    "range_pips": 67.3,
+    "close_in_range": 0.85,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.45922,
+    "chg_pips": 22.4,
+    "chg_pct": 0.49,
+    "range_pips": 41.5,
+    "close_in_range": 0.84,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.31073,
+    "chg_pips": 86.1,
+    "chg_pct": 0.084,
+    "range_pips": 958.9,
+    "close_in_range": 0.78,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.81746,
+    "chg_pips": -211.7,
+    "chg_pct": -0.215,
+    "range_pips": 755.2,
+    "close_in_range": 0.52,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.41991,
+    "chg_pips": 617.6,
+    "chg_pct": 0.356,
+    "range_pips": 1947.3,
+    "close_in_range": 0.8,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.64211,
+    "chg_pips": -789.0,
+    "chg_pct": -0.4,
+    "range_pips": 1922.7,
+    "close_in_range": 0.48,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 104.646,
+    "chg_pips": 21.5,
+    "chg_pct": 0.206,
+    "range_pips": 60.5,
+    "close_in_range": 0.99,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 19.762,
+    "chg_pips": -170.2,
+    "chg_pct": -7.93,
+    "range_pips": 190.1,
+    "close_in_range": 0.03,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "11:15",
+    "dir": "up",
+    "pips": 47.3,
+    "ret_pct": 0.435,
+    "minutes": 975,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "11:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -65.6,
+    "ret_pct": -0.6,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Job Openings and Labor Turnover - October 2026 pushed it along (-23.2 in 15 min, 35% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Job Openings and Labor Turnover - October 2026",
+      "ccy": null,
+      "pips": -23.2,
+      "share_of_leg": 0.35
+     },
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -23.2,
+      "share_of_leg": 0.35
+     }
+    ]
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "20:45",
+    "dir": "down",
+    "pips": -18.9,
+    "ret_pct": -0.118,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "20:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 110.0,
+    "ret_pct": 0.69,
+    "minutes": 1320,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "11:15",
+    "dir": "up",
+    "pips": 59.2,
+    "ret_pct": 0.454,
+    "minutes": 975,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "11:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -74.6,
+    "ret_pct": -0.57,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Job Openings and Labor Turnover - October 2026 pushed it along (-21.9 in 15 min, 29% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Job Openings and Labor Turnover - October 2026",
+      "ccy": null,
+      "pips": -21.9,
+      "share_of_leg": 0.29
+     },
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -21.9,
+      "share_of_leg": 0.29
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -31.7,
+    "ret_pct": -0.376,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOJ officials are said to see high chance of December rate … pushed it along (-8.2 in 15 min, 26% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOJ officials are said to see high chance of December rate hike",
+      "ccy": null,
+      "pips": -8.2,
+      "share_of_leg": 0.26
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "09:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 79.4,
+    "ret_pct": 0.946,
+    "minutes": 585,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Job Openings and Labor Turnover - October 2026 pushed it along (+19.2 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Job Openings and Labor Turnover - October 2026",
+      "ccy": null,
+      "pips": 19.2,
+      "share_of_leg": 0.24
+     },
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": 19.2,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "13:00",
+    "dir": "up",
+    "pips": 51.0,
+    "ret_pct": 0.772,
+    "minutes": 1080,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BOJ officials are said to see high chance of December rate … pushed it along (+8.6 in 15 min, 17% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BOJ officials are said to see high chance of December rate hike",
+      "ccy": null,
+      "pips": 8.6,
+      "share_of_leg": 0.17
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -31.3,
+    "ret_pct": -0.47,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 55.4%; November 2026 ISM Manufactur… pushed it along (-18.1 in 15 min, 58% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -18.1,
+      "share_of_leg": 0.58
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "21:45",
+    "dir": "up",
+    "pips": 12.3,
+    "ret_pct": 0.086,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "21:45",
+    "to": "09:15",
+    "dir": "down",
+    "pips": -41.5,
+    "ret_pct": -0.29,
+    "minutes": 690,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of Payments and International Investment Position…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:15",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 14.3,
+    "ret_pct": 0.1,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Gov Bullock Speaks moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "14:45",
+    "to": "15:45",
+    "dir": "down",
+    "pips": -20.9,
+    "ret_pct": -0.147,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Canada's manufacturing sector production fell again in No…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 34.0,
+    "ret_pct": 0.239,
+    "minutes": 180,
+    "cause": "US Job Openings and Labor Turnover - October 2026",
+    "cause_ccy": null,
+    "confidence": "medium",
+    "note": "US Job Openings and Labor Turnover - October 2026 -- +30.4 in the first 15 min, 89% of the leg",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": 30.4,
+      "share_of_leg": 0.89
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "04:00",
+    "dir": "up",
+    "pips": 13.9,
+    "ret_pct": 0.256,
+    "minutes": 540,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "04:00",
+    "to": "08:00",
+    "dir": "down",
+    "pips": -9.2,
+    "ret_pct": -0.169,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA Index of Commodity Prices - November 2026 moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "08:00",
+    "to": "13:15",
+    "dir": "up",
+    "pips": 16.3,
+    "ret_pct": 0.3,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "13:15",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -26.1,
+    "ret_pct": -0.479,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoE's Breeden: Case For Further Rate Hike Is In Play, But… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 2.2,
+    "ret_pct": 0.041,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RCM/TIPP Economic Optimism, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 47.5,
+    "ret_pct": 0.519,
+    "minutes": 1260,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBA's Gov. Bullock: We think monetary policy is restrictive pushed it along (+8.7 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBA's Gov. Bullock: We think monetary policy is restrictive",
+      "ccy": null,
+      "pips": 8.7,
+      "share_of_leg": 0.18
+     },
+     {
+      "title": "RBA Gov Bullock Speaks",
+      "ccy": "AUD",
+      "pips": 8.7,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -11.3,
+    "ret_pct": -0.123,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Job Openings and Labor Turnover - October 2026 moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "10:30",
+    "dir": "up",
+    "pips": 82.8,
+    "ret_pct": 0.437,
+    "minutes": 930,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Final Manufacturing PMI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "10:30",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -167.0,
+    "ret_pct": -0.877,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoE's Breeden: Case For Further Rate Hike Is In Play, But…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 85.6,
+    "ret_pct": 0.453,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Job Openings and Labor Turnover - October 2026 moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "02:15",
+    "dir": "down",
+    "pips": -9.9,
+    "ret_pct": -0.081,
+    "minutes": 435,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "02:15",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 62.2,
+    "ret_pct": 0.511,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBA Gov Bullock Speaks pushed it along (+15.6 in 15 min, 25% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBA Gov Bullock Speaks",
+      "ccy": "AUD",
+      "pips": 15.6,
+      "share_of_leg": 0.25
+     },
+     {
+      "title": "BOJ officials are said to see high chance of December rate hike",
+      "ccy": null,
+      "pips": 10.0,
+      "share_of_leg": 0.16
+     },
+     {
+      "title": "RBA's Gov. Bullock: We think monetary policy is restrictive",
+      "ccy": null,
+      "pips": 15.6,
+      "share_of_leg": 0.25
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "09:45",
+    "to": "11:45",
+    "dir": "down",
+    "pips": -19.7,
+    "ret_pct": -0.161,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Eurozone Manufacturing PMI highest since May 2022, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "11:45",
+    "to": "13:00",
+    "dir": "up",
+    "pips": 18.3,
+    "ret_pct": 0.15,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -7.9,
+    "ret_pct": -0.065,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Netanyahu Backed Off Iran Strike After US Rebuff: AP, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -5.5,
+    "ret_pct": -0.066,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "23:15",
+    "to": "02:15",
+    "dir": "up",
+    "pips": 7.8,
+    "ret_pct": 0.094,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Balance of Payments and International Investment Position…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "02:15",
+    "to": "06:45",
+    "dir": "down",
+    "pips": -5.8,
+    "ret_pct": -0.069,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Manufacturing sector growth slows in November, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "06:45",
+    "to": "09:15",
+    "dir": "up",
+    "pips": 8.0,
+    "ret_pct": 0.096,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Nationwide HPI m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "09:15",
+    "to": "11:00",
+    "dir": "down",
+    "pips": -8.1,
+    "ret_pct": -0.097,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Italian Manufacturing PMI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "11:00",
+    "to": "14:45",
+    "dir": "up",
+    "pips": 13.3,
+    "ret_pct": 0.159,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoE's Breeden: Case For Further Rate Hike Is In Play, But N… pushed it along (+6.1 in 15 min, 46% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoE's Breeden: Case For Further Rate Hike Is In Play, But Not Assured; No Sign Yet Of Second-Round Effects, Says Indirect Effects Have Been Weaker",
+      "ccy": null,
+      "pips": 6.1,
+      "share_of_leg": 0.46
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "14:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -13.9,
+    "ret_pct": -0.166,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 55.4%; November 2026 ISM Manufactur… pushed it along (-3.4 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -3.4,
+      "share_of_leg": 0.24
+     }
+    ]
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -6.4,
+    "ret_pct": -0.115,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "23:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 54.5,
+    "ret_pct": 0.98,
+    "minutes": 1170,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but RBA's Gov. Bullock: We think monetary policy is restrictive pushed it along (+9.8 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "RBA's Gov. Bullock: We think monetary policy is restrictive",
+      "ccy": null,
+      "pips": 9.8,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -6.2,
+    "ret_pct": -0.136,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "23:00",
+    "to": "03:30",
+    "dir": "up",
+    "pips": 13.1,
+    "ret_pct": 0.287,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan: Financial Statements Statistics of Corporation by …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "03:30",
+    "to": "08:45",
+    "dir": "down",
+    "pips": -13.7,
+    "ret_pct": -0.299,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item UK annual house price growth stalls in November, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "08:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 30.7,
+    "ret_pct": 0.673,
+    "minutes": 600,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RBA's Gov. Bullock: We think monetary policy is restricti…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "09:45",
+    "dir": "down",
+    "pips": -636.4,
+    "ret_pct": -0.618,
+    "minutes": 885,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bowman: Modernizing Banking Supervision: A Shared Agenda …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "09:45",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 902.4,
+    "ret_pct": 0.882,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Eurozone Manufacturing PMI highest since May 2022, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -160.6,
+    "ret_pct": -0.156,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RCM/TIPP Economic Optimism, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -245.4,
+    "ret_pct": -0.249,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "02:15",
+    "dir": "up",
+    "pips": 258.7,
+    "ret_pct": 0.264,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Rate, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "02:15",
+    "to": "12:45",
+    "dir": "down",
+    "pips": -620.6,
+    "ret_pct": -0.631,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "12:45",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 688.4,
+    "ret_pct": 0.704,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Netanyahu Backed Off Iran Strike After US Rebuff: AP, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -305.9,
+    "ret_pct": -0.311,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RCM/TIPP Economic Optimism, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "08:30",
+    "dir": "down",
+    "pips": -852.8,
+    "ret_pct": -0.491,
+    "minutes": 810,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "08:30",
+    "to": "16:00",
+    "dir": "up",
+    "pips": 1778.9,
+    "ret_pct": 1.03,
+    "minutes": 450,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -358.8,
+    "ret_pct": -0.206,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item RCM/TIPP Economic Optimism, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "09:45",
+    "dir": "down",
+    "pips": -1574.0,
+    "ret_pct": -0.798,
+    "minutes": 885,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bowman: Modernizing Banking Supervision: A Shared Agenda …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "09:45",
+    "to": "16:30",
+    "dir": "up",
+    "pips": 1469.5,
+    "ret_pct": 0.751,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Job Openings and Labor Turnover - October 2026 pushed it along (+235.9 in 15 min, 16% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Job Openings and Labor Turnover - October 2026",
+      "ccy": null,
+      "pips": 235.9,
+      "share_of_leg": 0.16
+     },
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": 235.9,
+      "share_of_leg": 0.16
+     }
+    ]
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "16:30",
+    "to": "17:30",
+    "dir": "down",
+    "pips": -777.4,
+    "ret_pct": -0.395,
+    "minutes": 60,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "17:30",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 167.4,
+    "ret_pct": 0.085,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "01:45",
+    "dir": "down",
+    "pips": -61.6,
+    "ret_pct": -0.606,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bessent: 3 million rials to the dollar. Congratulations t… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "01:45",
+    "to": "07:15",
+    "dir": "up",
+    "pips": 212.5,
+    "ret_pct": 2.102,
+    "minutes": 330,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item China: Manufacturing sector growth slows in November, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "07:15",
+    "to": "10:15",
+    "dir": "down",
+    "pips": -151.2,
+    "ret_pct": -1.464,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "10:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 327.4,
+    "ret_pct": 3.218,
+    "minutes": 510,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BoE's Breeden: Case For Further Rate Hike Is In Play, But…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "02:45",
+    "dir": "down",
+    "pips": -435.8,
+    "ret_pct": -1.199,
+    "minutes": 465,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Bowman: Modernizing Banking Supervision: A Shared Agenda …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "02:45",
+    "to": "12:30",
+    "dir": "up",
+    "pips": 772.1,
+    "ret_pct": 2.151,
+    "minutes": 585,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item BOJ officials are said to see high chance of December rat…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "12:30",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -711.0,
+    "ret_pct": -1.939,
+    "minutes": 375,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Manufacturing PMI at 55.4%; November 2026 ISM Manufactur… pushed it along (-304.2 in 15 min, 43% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "ccy": null,
+      "pips": -304.2,
+      "share_of_leg": 0.43
+     }
+    ]
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "JOLTS Job Openings +1 more",
+    "actual": "7.74M",
+    "forecast": "7.44M",
+    "previous": "7.52M",
+    "polarity": "normal",
+    "polarity_note": "beat surprise -> USD stronger 0.205%",
+    "own_ccy_impulse_pct": 0.205,
+    "top_movers": [
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.186,
+      "pips": -20.2,
+      "unit": "pips",
+      "sigma": -9.13
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.276,
+      "pips": 283.3,
+      "unit": "pips",
+      "sigma": 8.57
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.199,
+      "pips": -10.8,
+      "unit": "pips",
+      "sigma": -7.24
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.292,
+      "pips": 507.3,
+      "unit": "pips",
+      "sigma": 6.89
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.116,
+      "pips": -15.1,
+      "unit": "pips",
+      "sigma": -5.93
+     },
+     {
+      "instrument": "USD/NOK",
+      "pct": 0.211,
+      "pips": 206.7,
+      "unit": "pips",
+      "sigma": 5.67
+     }
+    ]
+   },
+   {
+    "time": "09:15",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "RBA Gov Bullock Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "unscored",
+    "polarity_note": "AUD stronger by 0.121%, but no forecast to score the surprise against",
+    "own_ccy_impulse_pct": 0.121,
+    "top_movers": [
+     {
+      "instrument": "EUR/GBP",
+      "pct": 0.022,
+      "pips": 1.8,
+      "unit": "pips",
+      "sigma": 1.71
+     },
+     {
+      "instrument": "AUD/NZD",
+      "pct": 0.028,
+      "pips": 3.4,
+      "unit": "pips",
+      "sigma": 1.34
+     },
+     {
+      "instrument": "USD/JPY",
+      "pct": 0.019,
+      "pips": 3.1,
+      "unit": "pips",
+      "sigma": 1.32
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.024,
+      "pips": -3.2,
+      "unit": "pips",
+      "sigma": -1.25
+     },
+     {
+      "instrument": "NZD/USD",
+      "pct": -0.033,
+      "pips": -1.8,
+      "unit": "pips",
+      "sigma": -1.21
+     },
+     {
+      "instrument": "USD/ZAR",
+      "pct": 0.045,
+      "pips": 78.1,
+      "unit": "pips",
+      "sigma": 1.07
+     }
+    ]
+   },
+   {
+    "time": "11:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "Core CPI Flash Estimate y/y +1 more",
+    "actual": "2.4%",
+    "forecast": "2.6%",
+    "previous": "2.5%",
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.012%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.012,
+    "top_movers": [
+     {
+      "instrument": "USD/JPY",
+      "pct": -0.03,
+      "pips": -4.8,
+      "unit": "pips",
+      "sigma": -2.04
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.031,
+      "pips": 4.0,
+      "unit": "pips",
+      "sigma": 1.57
+     },
+     {
+      "instrument": "EUR/GBP",
+      "pct": -0.019,
+      "pips": -1.6,
+      "unit": "pips",
+      "sigma": -1.52
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": -0.033,
+      "pips": -1.5,
+      "unit": "pips",
+      "sigma": -1.22
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": -0.029,
+      "pips": -2.4,
+      "unit": "pips",
+      "sigma": -1.03
+     },
+     {
+      "instrument": "AUD/CHF",
+      "pct": -0.03,
+      "pips": -1.7,
+      "unit": "pips",
+      "sigma": -0.96
+     }
+    ]
+   }
+  ],
+  "headline_count": 31,
+  "top_headlines": [
+   {
+    "time": "08:45",
+    "impact": "high",
+    "title": "BOJ officials are said to see high chance of December rate hike"
+   },
+   {
+    "time": "14:00",
+    "impact": "high",
+    "title": "BoE's Breeden: Case For Further Rate Hike Is In Play, But Not Assured; No Sign Yet Of Second-Round Effects, Says Indirect Effects Have Been Weaker"
+   },
+   {
+    "time": "16:00",
+    "impact": "high",
+    "title": "US Job Openings and Labor Turnover - October 2026"
+   },
+   {
+    "time": "16:00",
+    "impact": "high",
+    "title": "US Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report"
+   },
+   {
+    "time": "09:15",
+    "impact": "medium",
+    "title": "RBA's Gov. Bullock: We think monetary policy is restrictive"
+   },
+   {
+    "time": "15:30",
+    "impact": "medium",
+    "title": "Canada's manufacturing sector production fell again in November"
+   },
+   {
+    "time": "21:30",
+    "impact": "low",
+    "title": "Bessent: 3 million rials to the dollar. Congratulations to the IRGC and the politicians whose decisions pushed the rial to an all-time-low"
+   },
+   {
+    "time": "23:00",
+    "impact": "low",
+    "title": "Bowman: Modernizing Banking Supervision: A Shared Agenda for the Americas"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan: Financial Statements Statistics of Corporation by Industry, Quarterly"
+   },
+   {
+    "time": "00:45",
+    "impact": "low",
+    "title": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down"
+   },
+   {
+    "time": "01:30",
+    "impact": "low",
+    "title": "Balance of Payments and International Investment Position, Australia, September 2026"
+   },
+   {
+    "time": "01:30",
+    "impact": "low",
+    "title": "Building Approvals, Australia: October 2026"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "01:30",
+    "ccy": "AUD",
+    "impact": "High",
+    "event": "GDP q/q",
+    "forecast": "0.5%",
+    "previous": "0.4%"
+   },
+   {
+    "time": "08:30",
+    "ccy": "CHF",
+    "impact": "High",
+    "event": "CPI m/m",
+    "forecast": "-0.2%",
+    "previous": "0.2%"
+   },
+   {
+    "time": "09:40",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "forecast": null,
+    "previous": null
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The window was a US-data story: JOLTS came in at 7.74M vs 7.44M and ISM manufacturing was strong, lifting USD 0.151% to close at its best. AUD was the strongest major at 0.422%, helped by RBA Gov Bullock's restrictive-policy comments, while JPY and CHF lagged at -0.426% and -0.397%. EUR was flat as a soft Core CPI print was muted. EUR/USD closed -16.4 pips after a failed 47.3-pip up-leg; USD/JPY closed at its high +92.3 pips.",
+  "themes": [
+   {
+    "theme": "US data strength drives dollar to session best",
+    "evidence": "JOLTS 7.74M vs 7.44M beat, USD +0.151%; EUR/USD reacted at -9.13 sigma.",
+    "currencies": [
+     "USD"
+    ]
+   },
+   {
+    "theme": "RBA-linked AUD outperforms",
+    "evidence": "AUD strength +0.422%, RBA Bullock speech AUD +0.121%, AUD/NZD +40.2 pips.",
+    "currencies": [
+     "AUD",
+     "NZD"
+    ]
+   },
+   {
+    "theme": "JPY and CHF lag as funding currencies",
+    "evidence": "JPY -0.426%, CHF -0.397%; USD/JPY +92.3 pips close at high, USD/CHF +46.3 pips.",
+    "currencies": [
+     "JPY",
+     "CHF"
+    ]
+   }
+  ],
+  "currency_drivers": {
+   "USD": "Strong JOLTS/ISM US data lifted the dollar; closed at its best.",
+   "EUR": "Core CPI miss was muted; euro ended flat with no tradable driver.",
+   "JPY": "No own catalyst; yen remained the weakest major throughout the day.",
+   "GBP": "No UK catalyst; the pound attempted to lead but gave back most gains.",
+   "AUD": "RBA Gov Bullock's restrictive-policy comments supported the Aussie; selling was rejected.",
+   "CAD": "No own catalyst; CAD dip was bought and selling rejected.",
+   "CHF": "No own catalyst; franc attempt rejected and stayed weak.",
+   "NZD": "No own catalyst; held range with no independent driver."
+  },
+  "leg_notes": {
+   "EUR/USD": "EUR/USD's 47.3-pip up-leg to 11:15 lacked a clear catalyst and was fully reversed by a -65.6-pip US-data down-leg to close -16.4 pips."
+  },
+  "polarity_reads": [
+   {
+    "event": "JOLTS Job Openings +1 more",
+    "read": "A 7.74M vs 7.44M beat lifted USD 0.205%; EUR/USD -9.13 sigma shows a stretched short-dollar tape that squeezes on strong data."
+   },
+   {
+    "event": "Core CPI Flash Estimate y/y +1 more",
+    "read": "2.4% vs 2.6% miss produced only a 0.012% basket move; euro positioning is not repricing ECB expectations on this release."
+   },
+   {
+    "event": "RBA Gov Bullock Speaks",
+    "read": "AUD strengthened 0.121% but no forecast to score; the move is modest RBA support, not a clean surprise."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "USD data continuation, AUD resilience",
+    "probability": 0.45,
+    "thesis": "Follow-through from JOLTS/ISM keeps the dollar bid; RBA rhetoric keeps AUD outperforming; JPY/CHF remain the funding laggards.",
+    "triggers": [
+     "Australia GDP q/q prints at/above 0.5% forecast",
+     "CHF CPI m/m prints at/below -0.2% forecast",
+     "ECB Lagarde does not push back hawkishly"
+    ],
+    "invalidation": "AUD GDP disappoints, risk sentiment reverses, and USD strength stalls.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 65.6,
+      "rationale": "Repeat of today's US-data down-leg; EUR contributed 0.0%."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "up",
+      "magnitude_pips": 110.0,
+      "rationale": "USD +0.151% plus JPY weakness from today's tape."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "up",
+      "magnitude_pips": 51.0,
+      "rationale": "AUD +0.422% strength outweighs USD +0.151%."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "up",
+      "magnitude_pips": 79.4,
+      "rationale": "USD strength and CHF weakness repeat today's climb."
+     }
+    ]
+   },
+   {
+    "name": "Profit-taking in extended USD/AUD",
+    "probability": 0.35,
+    "thesis": "After USD closed at its best and AUD led at 0.422%, stretched positions unwind as no fresh US data hits.",
+    "triggers": [
+     "Australia GDP q/q misses 0.5% forecast",
+     "Risk appetite stabilizes, reducing carry demand",
+     "CHF CPI avoids deeper negative surprise"
+    ],
+    "invalidation": "US data momentum extends and AUD ignores soft GDP.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 47.3,
+      "rationale": "Reverses part of today's -65.6-pip US-data down-leg."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 18.9,
+      "rationale": "Initial USD/JPY down-leg shows the crowded long can fade."
+     },
+     {
+      "instrument": "AUD/USD",
+      "direction": "down",
+      "magnitude_pips": 31.3,
+      "rationale": "AUD gives back part of its 51.0-pip rally on profit-taking."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 31.7,
+      "rationale": "Unwinds the CHF-selling portion of today's USD/CHF gain."
+     }
+    ]
+   },
+   {
+    "name": "CHF rebound / European repricing",
+    "probability": 0.2,
+    "thesis": "CHF CPI beats low expectations and Lagarde sounds more hawkish, forcing a squeeze in weak CHF and flat EUR.",
+    "triggers": [
+     "CHF CPI m/m prints above -0.2% forecast",
+     "ECB President Lagarde hints at persistent inflation",
+     "EUR/CHF extends today's down-leg"
+    ],
+    "invalidation": "CHF CPI meets/softens and Lagarde remains neutral.",
+    "pair_paths": [
+     {
+      "instrument": "USD/CHF",
+      "direction": "down",
+      "magnitude_pips": 79.4,
+      "rationale": "CHF strength reverses today's 79.4-pip USD/CHF up-leg."
+     },
+     {
+      "instrument": "EUR/CHF",
+      "direction": "down",
+      "magnitude_pips": 11.3,
+      "rationale": "Repeats tonight's 11.3-pip EUR/CHF down-leg on CHF demand."
+     },
+     {
+      "instrument": "AUD/CHF",
+      "direction": "down",
+      "magnitude_pips": 6.4,
+      "rationale": "AUD/CHF gives back its initial 6.4-pip drop from earlier."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "AUD GDP q/q misses 0.5% forecast",
+    "why_it_matters": "AUD is strongest at 0.422%; a miss would unwind the RBA-supported bid.",
+    "watch": "AUD/USD 51.0-pip rally and AUD/NZD +40.2 pips."
+   },
+   {
+    "risk": "CHF CPI m/m comes in above -0.2% forecast",
+    "why_it_matters": "CHF is stretched weak at -0.397%; a positive surprise could force a CHF short squeeze.",
+    "watch": "USD/CHF 46.3-pip gain and EUR/CHF 36.4-pip gain."
+   },
+   {
+    "risk": "Lagarde sounds more hawkish than expected",
+    "why_it_matters": "EUR closed flat at 0.0%, so positioning could break either way on her tone.",
+    "watch": "EUR/USD and EUR/CHF close-in-range levels."
+   }
+  ],
+  "calendar_ahead_note": "Ahead: 01:30 AUD GDP q/q (fcst 0.5% vs prev 0.4%), 08:30 CHF CPI m/m (fcst -0.2% vs prev 0.2%), 09:40 ECB President Lagarde Speaks. These can extend or reverse AUD strength, squeeze CHF shorts, and move a flat EUR.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 16991,
+   "completion_tokens": 10426,
+   "total_tokens": 27417,
+   "prompt_tokens_details": {
+    "cached_tokens": 640
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 8314
+   },
+   "prompt_cache_hit_tokens": 640,
+   "prompt_cache_miss_tokens": 16351
+  }
+ }
+}
