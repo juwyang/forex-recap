@@ -15,7 +15,12 @@ import time
 import urllib.error
 import urllib.request
 
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# Identify as what this is. The old value was a Chrome string, and in December
+# 2026 ForexFactory began refusing exactly that: a browser user-agent arriving
+# without a browser's TLS fingerprint, and known scraper libraries by name
+# (python-requests, the urllib default). An honest project identifier is
+# accepted, and is the right thing to send in any case.
+UA = "forex-recap/1.0 (+https://github.com/juwyang/forex-recap)"
 CACHE_DIR = os.environ.get("FR_CACHE_DIR", os.path.join(os.getcwd(), "cache"))
 
 # Both upstreams answer 429 under bursts, so every live request is spaced out
@@ -41,10 +46,21 @@ def _cache_path(url):
     return os.path.join(CACHE_DIR, h + ".cache")
 
 
+# A 4xx that is not 408 or 429 will say the same thing however many times it
+# is asked. Retrying one is not resilience: it turns an error a human could
+# read in two seconds into a silent hang. A 403 across 38 instruments at five
+# attempts each, with backoff, is half an hour of nothing -- which is exactly
+# how this failure presented when FF started refusing the old user-agent.
+PERMANENT = {400, 401, 403, 404, 405, 410, 422}
+
+
+def _is_permanent(exc):
+    code = getattr(exc, "code", None)
+    return isinstance(code, int) and code in PERMANENT
+
+
 def _backoff(attempt, exc):
     """Exponential with jitter; a 429 gets a much longer cool-down."""
-    # mds-api has shown no rate limiting, but a 429 from any upstream is worth
-    # waiting out properly rather than hammering through.
     base = 60.0 if "429" in str(exc) else 4.0
     return base * (1.7 ** attempt) * (0.75 + random.random() * 0.5)
 
@@ -73,6 +89,8 @@ def fetch(url, ttl=900, timeout=30, retries=5, headers=None):
             return body
         except Exception as exc:  # noqa: BLE001 - upstream failures are varied
             last = exc
+            if _is_permanent(exc):
+                break
             if attempt < retries - 1:
                 time.sleep(_backoff(attempt, exc))
     # Stale cache beats nothing at all.
@@ -114,6 +132,8 @@ def fetch_json(url, ttl=900, timeout=30, retries=5, headers=None):
             return data
         except Exception as exc:  # noqa: BLE001
             last = exc
+            if _is_permanent(exc):
+                break
             if attempt < retries - 1:
                 time.sleep(_backoff(attempt, exc))
     if os.path.exists(path):

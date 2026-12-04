@@ -57,6 +57,10 @@ foreach ($at in '07:05', '19:05') {
     $triggers += $t
 }
 
+# 90 minutes, not 30: a backlog is legitimate work, and catchup rebuilding a
+# long weekend runs to twenty minutes on its own. The old limit killed the run
+# mid-build and reported it as 0xC000013A, which reads like a crash.
+#
 # RestartCount fires only when the run exits non-zero -- an upstream timeout,
 # a push that raced someone else -- so a healthy day is exactly two runs.
 $settings = New-ScheduledTaskSettingsSet `
@@ -64,7 +68,7 @@ $settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
     -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -RunOnlyIfNetworkAvailable `
-    -ExecutionTimeLimit (New-TimeSpan -Minutes 30) `
+    -ExecutionTimeLimit (New-TimeSpan -Minutes 90) `
     -MultipleInstances IgnoreNew
 
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $triggers `

@@ -67,7 +67,10 @@ try {
     git -c rebase.autoStash=true pull --rebase --quiet
     if ($LASTEXITCODE -ne 0) { Write-Log 'FAIL: git pull --rebase'; exit 1 }
 
-    & $Python -m forexrecap.run --catchup --catchup-days $CatchupDays --out reports 2>&1 |
+    # -u because stdout through a pipe is block-buffered: when the task was
+    # killed at its time limit the whole run's output was still sitting in the
+    # buffer, so five days of failures logged nothing but "--- start ---".
+    & $Python -u -m forexrecap.run --catchup --catchup-days $CatchupDays --out reports 2>&1 |
         ForEach-Object { Write-Log $_ }
     if ($LASTEXITCODE -ne 0) { Write-Log "FAIL: build exited $LASTEXITCODE"; exit 1 }
 
