@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>FX Daily Recap 2026-12-04</title>
+<style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --fg:#1c1c1a; --dim:#6b6b66; --line:#e3e2de;
+  --flat:#eceae6; --up:#12783f; --down:#c0392b; --accent:#2b5cd9;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#131315; --panel:#1a1a1d; --fg:#e9e8e4; --dim:#96958f; --line:#2c2c30;
+  --flat:#262629; --up:#3ec27a; --down:#f0705f; --accent:#7aa2ff;
+}}
+:root[data-theme=dark]{
+  --bg:#131315; --panel:#1a1a1d; --fg:#e9e8e4; --dim:#96958f; --line:#2c2c30;
+  --flat:#262629; --up:#3ec27a; --down:#f0705f; --accent:#7aa2ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:17px;margin:44px 0 12px;letter-spacing:-.01em;
+  padding-bottom:7px;border-bottom:1px solid var(--line)}
+h3{font-size:14px;margin:22px 0 8px;color:var(--dim);
+  text-transform:uppercase;letter-spacing:.07em}
+p{margin:0 0 10px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.sub{color:var(--dim);font-size:13.5px;margin-bottom:2px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.dim{color:var(--dim)}
+.nowrap{white-space:nowrap}
+.up{color:var(--up)} .down{color:var(--down)}
+td.dir{text-align:center;font-size:11px;width:20px}
+.lede{font-size:16.5px;line-height:1.6;margin-bottom:18px}
+.empty,.warn{color:var(--dim);font-size:13.5px;background:var(--flat);
+  padding:10px 13px;border-radius:7px;border:1px solid var(--line)}
+
+/* header strip */
+.strip{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.kv{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+  padding:8px 12px;min-width:96px}
+.kv .k{font-size:10.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em}
+.kv .v{font-family:var(--mono);font-size:15px;font-weight:600;margin-top:2px}
+
+/* market map */
+.mm-scroll{overflow-x:auto;padding-bottom:6px}
+.mm{display:flex;gap:5px;min-width:760px}
+.mm-col{flex:1 1 0;display:flex;flex-direction:column;gap:2px;min-width:96px}
+.mm-cell{height:32px;border-radius:4px;padding:0 8px;display:flex;
+  align-items:center;justify-content:space-between;font-size:11.5px}
+.mm-pair{font-weight:600;letter-spacing:-.01em}
+.mm-val{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.mm-head{height:38px;border-radius:4px;background:var(--panel);
+  border:1px solid var(--line);display:flex;align-items:center;
+  justify-content:space-between;padding:0 8px;margin:3px 0}
+.mm-head b{font-size:14px;letter-spacing:.02em}
+.mm-head span{font-family:var(--mono);font-size:11px;color:var(--dim)}
+
+/* tables */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw table{min-width:430px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:600;font-size:10.5px;color:var(--dim);
+  text-transform:uppercase;letter-spacing:.07em;padding:0 9px 7px;
+  border-bottom:1px solid var(--line)}
+th.num{text-align:right}
+td{padding:8px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+
+.drivers{list-style:none;margin:0 0 4px;padding:0}
+.drivers li{display:flex;gap:10px;align-items:baseline;padding:7px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+.drivers li:last-child{border-bottom:none}
+.dr-ccy{font-weight:700;width:38px;flex:none}
+.dr-str{font-family:var(--mono);font-size:12px;width:56px;flex:none;text-align:right}
+.dr-txt{flex:1}
+.dr-note{display:block;font-style:normal;font-family:var(--mono);
+  font-size:11.5px;color:var(--dim);margin-top:2px}
+
+/* the dollar grid: six buckets across, one currency per row */
+table.grid{font-size:12.5px;min-width:900px}
+table.grid th.gcol{vertical-align:top;padding:0 6px 7px;text-align:center;
+  border-bottom:1px solid var(--line)}
+table.grid th.gcol.day{background:var(--flat)}
+.gt{display:block;font-family:var(--mono);font-size:10.5px;color:var(--fg);
+  font-weight:700;letter-spacing:0;text-transform:none;margin-bottom:3px}
+.gev{display:block;font-size:9px;font-weight:600;line-height:1.35;
+  padding:1px 4px;border-radius:3px;margin-bottom:1px;text-transform:none;
+  letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table.grid th.grow{text-align:left;font-size:12.5px;color:var(--fg);
+  text-transform:none;letter-spacing:0;padding:6px 9px;white-space:nowrap;
+  border-bottom:1px solid var(--line)}
+table.grid th.grow b{font-size:13px}
+.gq{display:block;font-family:var(--mono);font-size:9.5px;color:var(--dim);
+  font-weight:400;margin-top:1px}
+table.grid td{padding:6px 7px;line-height:1.3}
+table.grid td em{display:block;font-style:normal;font-family:var(--mono);
+  font-size:10px;opacity:.65;margin-top:1px}
+table.grid td.day{background:var(--flat);font-weight:700}
+table.grid tbody tr:hover td{background:var(--flat)}
+table.grid tr.gsep th{font-size:9.5px;color:var(--dim);text-transform:uppercase;
+  letter-spacing:.08em;padding-top:12px;font-weight:600}
+table.grid tr.gsep th b{font-weight:600}
+
+table.crosses{font-size:13px;min-width:760px}
+table.crosses td.mono{font-size:12.5px}
+
+/* badges */
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;padding:2px 6px;border-radius:4px;margin-right:6px;
+  vertical-align:1px}
+.pol-normal{background:rgba(18,120,63,.15);color:var(--up)}
+.pol-inverted{background:rgba(192,57,43,.16);color:var(--down)}
+.pol-muted{background:var(--flat);color:var(--dim)}
+.imp{display:inline-block;font-size:9.5px;font-weight:700;padding:2px 5px;
+  border-radius:3px;text-transform:uppercase;letter-spacing:.04em}
+.imp-high{background:rgba(192,57,43,.16);color:var(--down)}
+.imp-medium{background:rgba(214,138,26,.18);color:#c07d10}
+.imp-low{background:var(--flat);color:var(--dim)}
+.chip{display:inline-block;background:var(--flat);color:var(--dim);font-size:10px;
+  font-weight:700;padding:1px 5px;border-radius:3px;margin-left:5px}
+
+/* reactions */
+.react{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:14px 16px;margin-bottom:11px}
+.react-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.react-head .t{color:var(--dim);font-size:13px}
+.react-head .ccy{font-weight:700;font-size:13px}
+.react-head .rtitle{flex:1 1 240px;font-weight:600}
+.members{color:var(--dim);font-size:12px;margin-top:4px}
+.react-nums{font-family:var(--mono);font-size:12.5px;color:var(--dim);margin-top:7px}
+.react-note{font-size:13.5px;margin-top:5px}
+.mv-head{font-size:10.5px;color:var(--dim);text-transform:uppercase;
+  letter-spacing:.06em;margin:11px 0 5px}
+.movers{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.movers li{display:flex;gap:7px;align-items:baseline;background:var(--flat);
+  border-radius:6px;padding:4px 9px;font-size:12.5px}
+.mv-name{font-weight:600}
+.mv-sig{font-family:var(--mono);font-weight:700}
+.mv-pips{font-family:var(--mono);color:var(--dim);font-size:11.5px}
+
+/* analysis */
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:11px}
+.theme{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+.theme-h{font-weight:650;margin-bottom:5px}
+.theme-b{font-size:13.5px;color:var(--dim)}
+.reads{margin:0;padding-left:19px} .reads li{margin-bottom:7px;font-size:13.5px}
+.scenarios{display:flex;flex-direction:column;gap:13px}
+.scen{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:15px 17px}
+.scen-h{display:flex;align-items:baseline;gap:10px;margin-bottom:7px}
+.scen-p{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--accent)}
+.scen-h b{font-size:15.5px}
+.trig{margin:6px 0;padding-left:19px;font-size:13px;color:var(--dim)}
+.scen-inval{font-size:13px;color:var(--dim);margin:8px 0 4px}
+.paths{margin-top:9px}
+.risks{list-style:none;margin:0;padding:0;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:11px}
+.risks li{background:var(--panel);border:1px solid var(--line);
+  border-left:3px solid var(--down);border-radius:9px;padding:12px 14px;font-size:13.5px}
+.risks li div{color:var(--dim);margin-top:4px}
+.watch{font-size:12.5px;font-family:var(--mono)}
+.heads{list-style:none;margin:0;padding:0}
+.heads li{display:flex;gap:9px;align-items:baseline;padding:6px 0;
+  border-bottom:1px solid var(--line);font-size:13.5px}
+.heads .t{color:var(--dim);font-size:12.5px}
+footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--line);
+  color:var(--dim);font-size:12.5px}
+@media(max-width:640px){.wrap{padding:20px 13px 60px}h1{font-size:21px}}
+</style></head><body>
+<div class="wrap">
+<h1>FX Daily Recap &mdash; 2026-12-04</h1>
+<div class="sub">Thu 03 Dec 19:00 &rarr; Fri 04 Dec 19:00 CET &middot; Asia -&gt; London -&gt; NY morning</div>
+<div class="strip"><div class="kv"><div class="k">window</div><div class="v ">24h</div></div><div class="kv"><div class="k">strongest</div><div class="v ">CAD +0.38%</div></div><div class="kv"><div class="k">weakest</div><div class="v ">AUD -0.65%</div></div><div class="kv"><div class="k">releases</div><div class="v ">13 timed</div></div><div class="kv"><div class="k">headlines</div><div class="v ">18</div></div><div class="kv"><div class="k">instruments</div><div class="v ">38</div></div></div>
+
+<h2>Where the money went</h2>
+<p class="lede">The tape was dominated by the US employment miss: payrolls printed -6K versus 92K forecast, sending USD down 0.460% on the initial impulse. CAD was strongest on its own jobs beat, while AUD and NZD were weakest with no own catalysts. The initial dollar move faded, leaving USD nearly unchanged at -0.003% and EUR/USD up 15.9 pips. Risk backdrop was fragile with VIX up 8.195%, but the FX follow-through was limited.</p>
+<div class="themes">
+<div class="theme"><div class="theme-h">US payrolls miss drove USD weakness then faded<span class="chip">USD</span><span class="chip">EUR</span><span class="chip">GBP</span><span class="chip">CHF</span><span class="chip">CAD</span></div><div class="theme-b">Non-Farm Employment Change actual -6K vs 92K forecast; USD own-currency impulse -0.460%; USD strength closed -0.003%.</div></div>
+<div class="theme"><div class="theme-h">Canada jobs beat made CAD the strongest major<span class="chip">CAD</span><span class="chip">USD</span></div><div class="theme-b">Employment Change actual 23.9K vs 19.2K forecast; CAD strength 0.335% rank 1; USD/CAD -0.343%.</div></div>
+<div class="theme"><div class="theme-h">Commodity FX underperformed without own catalysts<span class="chip">AUD</span><span class="chip">NZD</span></div><div class="theme-b">AUD strength -0.574% and NZD -0.188%; both attempt-rejected with no own releases.</div></div>
+</div>
+<h3>What the reactions imply</h3><ul class="reads">
+<li><b>Employment Change +1 more</b> &mdash; CAD beat produced +0.179% own-currency impulse; normal reaction suggests market was positioned for a softer employment print and forced CAD buying.</li>
+<li><b>Non-Farm Employment Change +2 more</b> &mdash; A -6K vs 92K miss produced -0.460% own-currency impulse; clean dollar selling shows market was not positioned for a large payrolls shortfall.</li>
+<li><b>Prelim UoM Consumer Sentiment +1 more</b> &mdash; Actual 55.7 beat 53.4 but basket moved only 0.029%, inside the noise floor; market treated the beat as no new information.</li>
+</ul>
+
+<h2>Currency market map</h2>
+<p class="sub">Every major against every other over the window. Columns ordered
+strongest to weakest by mean move against the other seven. Reciprocal cells are
+exact inverses, so USD/AUD is not simply the negative of AUD/USD.</p>
+<div class="mm-scroll"><div class="mm">
+<div class="mm-col">
+<div class="mm-pad" style="height:0px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 20%);color:#fff"><span class="mm-pair">CAD/AUD</span><span class="mm-val">+0.91%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 28%);color:#fff"><span class="mm-pair">CAD/NZD</span><span class="mm-val">+0.52%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 34%);color:#fff"><span class="mm-pair">CAD/USD</span><span class="mm-val">+0.34%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 35%);color:#fff"><span class="mm-pair">CAD/CHF</span><span class="mm-val">+0.30%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 36%);color:#fff"><span class="mm-pair">CAD/JPY</span><span class="mm-val">+0.27%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 38%);color:#fff"><span class="mm-pair">CAD/EUR</span><span class="mm-val">+0.19%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 40%);color:#fff"><span class="mm-pair">CAD/GBP</span><span class="mm-val">+0.15%</span></div>
+<div class="mm-head"><b>CAD</b><span>+0.38%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:34px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 21%);color:#fff"><span class="mm-pair">GBP/AUD</span><span class="mm-val">+0.76%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 33%);color:#fff"><span class="mm-pair">GBP/NZD</span><span class="mm-val">+0.37%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 38%);color:#fff"><span class="mm-pair">GBP/USD</span><span class="mm-val">+0.19%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 40%);color:#fff"><span class="mm-pair">GBP/CHF</span><span class="mm-val">+0.15%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 40%);color:#fff"><span class="mm-pair">GBP/JPY</span><span class="mm-val">+0.12%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 43%);color:#fff"><span class="mm-pair">GBP/EUR</span><span class="mm-val">+0.04%</span></div>
+<div class="mm-head"><b>GBP</b><span>+0.21%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 40%);color:#fff"><span class="mm-pair">GBP/CAD</span><span class="mm-val">-0.15%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:68px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 22%);color:#fff"><span class="mm-pair">EUR/AUD</span><span class="mm-val">+0.72%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 34%);color:#fff"><span class="mm-pair">EUR/NZD</span><span class="mm-val">+0.33%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 40%);color:#fff"><span class="mm-pair">EUR/USD</span><span class="mm-val">+0.15%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 41%);color:#fff"><span class="mm-pair">EUR/CHF</span><span class="mm-val">+0.11%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 42%);color:#fff"><span class="mm-pair">EUR/JPY</span><span class="mm-val">+0.08%</span></div>
+<div class="mm-head"><b>EUR</b><span>+0.16%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 43%);color:#fff"><span class="mm-pair">EUR/GBP</span><span class="mm-val">-0.04%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 38%);color:#fff"><span class="mm-pair">EUR/CAD</span><span class="mm-val">-0.19%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:102px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 25%);color:#fff"><span class="mm-pair">JPY/AUD</span><span class="mm-val">+0.64%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 36%);color:#fff"><span class="mm-pair">JPY/NZD</span><span class="mm-val">+0.26%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 42%);color:#fff"><span class="mm-pair">JPY/USD</span><span class="mm-val">+0.07%</span></div>
+<div class="mm-cell" style="background:var(--flat);color:var(--fg)"><span class="mm-pair">JPY/CHF</span><span class="mm-val">+0.03%</span></div>
+<div class="mm-head"><b>JPY</b><span>+0.08%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 42%);color:#fff"><span class="mm-pair">JPY/EUR</span><span class="mm-val">-0.08%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 40%);color:#fff"><span class="mm-pair">JPY/GBP</span><span class="mm-val">-0.12%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 36%);color:#fff"><span class="mm-pair">JPY/CAD</span><span class="mm-val">-0.27%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:136px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 26%);color:#fff"><span class="mm-pair">CHF/AUD</span><span class="mm-val">+0.61%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 37%);color:#fff"><span class="mm-pair">CHF/NZD</span><span class="mm-val">+0.22%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 43%);color:#fff"><span class="mm-pair">CHF/USD</span><span class="mm-val">+0.04%</span></div>
+<div class="mm-head"><b>CHF</b><span>+0.04%</span></div>
+<div class="mm-cell" style="background:var(--flat);color:var(--fg)"><span class="mm-pair">CHF/JPY</span><span class="mm-val">-0.03%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 41%);color:#fff"><span class="mm-pair">CHF/EUR</span><span class="mm-val">-0.11%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 40%);color:#fff"><span class="mm-pair">CHF/GBP</span><span class="mm-val">-0.15%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 35%);color:#fff"><span class="mm-pair">CHF/CAD</span><span class="mm-val">-0.30%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:170px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 27%);color:#fff"><span class="mm-pair">USD/AUD</span><span class="mm-val">+0.57%</span></div>
+<div class="mm-cell" style="background:hsl(145 58% 38%);color:#fff"><span class="mm-pair">USD/NZD</span><span class="mm-val">+0.19%</span></div>
+<div class="mm-head"><b>USD</b><span>-0.00%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 43%);color:#fff"><span class="mm-pair">USD/CHF</span><span class="mm-val">-0.04%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 42%);color:#fff"><span class="mm-pair">USD/JPY</span><span class="mm-val">-0.07%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 40%);color:#fff"><span class="mm-pair">USD/EUR</span><span class="mm-val">-0.15%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 38%);color:#fff"><span class="mm-pair">USD/GBP</span><span class="mm-val">-0.19%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 34%);color:#fff"><span class="mm-pair">USD/CAD</span><span class="mm-val">-0.34%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:204px"></div>
+<div class="mm-cell" style="background:hsl(145 58% 32%);color:#fff"><span class="mm-pair">NZD/AUD</span><span class="mm-val">+0.39%</span></div>
+<div class="mm-head"><b>NZD</b><span>-0.21%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 38%);color:#fff"><span class="mm-pair">NZD/USD</span><span class="mm-val">-0.19%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 37%);color:#fff"><span class="mm-pair">NZD/CHF</span><span class="mm-val">-0.22%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 36%);color:#fff"><span class="mm-pair">NZD/JPY</span><span class="mm-val">-0.25%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 34%);color:#fff"><span class="mm-pair">NZD/EUR</span><span class="mm-val">-0.33%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 33%);color:#fff"><span class="mm-pair">NZD/GBP</span><span class="mm-val">-0.37%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 28%);color:#fff"><span class="mm-pair">NZD/CAD</span><span class="mm-val">-0.52%</span></div>
+</div>
+<div class="mm-col">
+<div class="mm-pad" style="height:238px"></div>
+<div class="mm-head"><b>AUD</b><span>-0.65%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 32%);color:#fff"><span class="mm-pair">AUD/NZD</span><span class="mm-val">-0.39%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 27%);color:#fff"><span class="mm-pair">AUD/USD</span><span class="mm-val">-0.57%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 26%);color:#fff"><span class="mm-pair">AUD/CHF</span><span class="mm-val">-0.61%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 25%);color:#fff"><span class="mm-pair">AUD/JPY</span><span class="mm-val">-0.64%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 23%);color:#fff"><span class="mm-pair">AUD/EUR</span><span class="mm-val">-0.71%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 21%);color:#fff"><span class="mm-pair">AUD/GBP</span><span class="mm-val">-0.75%</span></div>
+<div class="mm-cell" style="background:hsl(2 58% 20%);color:#fff"><span class="mm-pair">AUD/CAD</span><span class="mm-val">-0.91%</span></div>
+</div>
+</div></div>
+
+<h2>Event reaction functions and polarity</h2>
+<p class="sub">Each release is measured from the last complete bar before it.
+Polarity asks whether the currency moved the way its surprise implies &mdash;
+an <b>inverted</b> read is the one worth acting on.</p>
+<div class="react"><div class="react-head"><span class="mono t">14:30</span><span class="ccy">CAD</span><span class="imp imp-high">High</span><span class="rtitle">Employment Change +1 more</span><span class="badge pol-normal">textbook polarity</span></div><div class="members">released together: Employment Change, Unemployment Rate</div><div class="react-nums">actual <b>23.9K</b> &middot; forecast 19.2K &middot; previous -4.7K</div><div class="react-note">beat surprise -&gt; CAD stronger 0.179%</div><div class="mv-head">strongest reactions, 5 min, normalised by each instrument’s own volatility</div><ul class="movers"><li><span class="mv-name">USD/CAD</span><span class="mv-sig down">-13.8σ</span><span class="mv-pips">-74.6</span></li><li><span class="mv-name">EUR/USD</span><span class="mv-sig up">+13.7σ</span><span class="mv-pips">+49.8</span></li><li><span class="mv-name">GBP/USD</span><span class="mv-sig up">+12.9σ</span><span class="mv-pips">+53.6</span></li><li><span class="mv-name">USD/SEK</span><span class="mv-sig down">-12.5σ</span><span class="mv-pips">-639.0</span></li><li><span class="mv-name">USD/CHF</span><span class="mv-sig down">-12.3σ</span><span class="mv-pips">-41.7</span></li><li><span class="mv-name">Gold/USD</span><span class="mv-sig up">+12.2σ</span><span class="mv-pips">+660.9</span></li></ul></div>
+<div class="react"><div class="react-head"><span class="mono t">14:30</span><span class="ccy">USD</span><span class="imp imp-high">High</span><span class="rtitle">Non-Farm Employment Change +2 more</span><span class="badge pol-normal">textbook polarity</span></div><div class="members">released together: Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate</div><div class="react-nums">actual <b>-6K</b> &middot; forecast 92K &middot; previous 165K &middot; revised 144K</div><div class="react-note">miss surprise -&gt; USD weaker 0.460%</div><div class="mv-head">strongest reactions, 5 min, normalised by each instrument’s own volatility</div><ul class="movers"><li><span class="mv-name">USD/CAD</span><span class="mv-sig down">-13.8σ</span><span class="mv-pips">-74.6</span></li><li><span class="mv-name">EUR/USD</span><span class="mv-sig up">+13.7σ</span><span class="mv-pips">+49.8</span></li><li><span class="mv-name">GBP/USD</span><span class="mv-sig up">+12.9σ</span><span class="mv-pips">+53.6</span></li><li><span class="mv-name">USD/SEK</span><span class="mv-sig down">-12.5σ</span><span class="mv-pips">-639.0</span></li><li><span class="mv-name">USD/CHF</span><span class="mv-sig down">-12.3σ</span><span class="mv-pips">-41.7</span></li><li><span class="mv-name">Gold/USD</span><span class="mv-sig up">+12.2σ</span><span class="mv-pips">+660.9</span></li></ul></div>
+<div class="react"><div class="react-head"><span class="mono t">16:00</span><span class="ccy">USD</span><span class="imp imp-medium">Medium</span><span class="rtitle">Prelim UoM Consumer Sentiment +1 more</span><span class="badge pol-muted">no reaction</span></div><div class="members">released together: Prelim UoM Consumer Sentiment, Prelim UoM Inflation Expectations</div><div class="react-nums">actual <b>55.7</b> &middot; forecast 53.4 &middot; previous 51.0 &middot; revised 51.5</div><div class="react-note">basket moved 0.029%, inside the noise floor</div><div class="mv-head">strongest reactions, 5 min, normalised by each instrument’s own volatility</div><ul class="movers"><li><span class="mv-name">AUD/NZD</span><span class="mv-sig down">-2.7σ</span><span class="mv-pips">-8.2</span></li><li><span class="mv-name">AUD/CHF</span><span class="mv-sig down">-2.1σ</span><span class="mv-pips">-5.1</span></li><li><span class="mv-name">AUD/USD</span><span class="mv-sig down">-1.5σ</span><span class="mv-pips">-4.6</span></li><li><span class="mv-name">EUR/CHF</span><span class="mv-sig down">-1.0σ</span><span class="mv-pips">-2.0</span></li><li><span class="mv-name">USD/CAD</span><span class="mv-sig up">+0.9σ</span><span class="mv-pips">+4.8</span></li><li><span class="mv-name">USD/JPY</span><span class="mv-sig down">-0.9σ</span><span class="mv-pips">-3.9</span></li></ul></div>
+
+<h2>The session against the dollar</h2>
+<p class="sub">Every row faces the same way &mdash; <b>currency vs USD</b> &mdash; so any cross is the difference of two rows: EUR/CHF is the EUR row minus the CHF row. Rows marked with a quote in grey are inverted from the pair the market quotes, so a positive JPY reading is USD/JPY falling. Pips keep the traded pair&rsquo;s own tick. Buckets are 4 hours and chain exactly into the day column.</p><div class="tw"><table class="grid"><thead><tr><th></th><th class="gcol"><span class="gt">19:00&ndash;23:00</span></th><th class="gcol"><span class="gt">23:00&ndash;03:00</span></th><th class="gcol"><span class="gt">03:00&ndash;07:00</span></th><th class="gcol"><span class="gt">07:00&ndash;11:00</span></th><th class="gcol"><span class="gt">11:00&ndash;15:00</span><span class="gev imp-high" title="14:30 Employment Change +1 more  (actual 23.9K vs 19.2K)">CAD Employment Change +1 …</span><span class="gev imp-high" title="14:30 Non-Farm Employment Change +2 more  (actual -6K vs 92K)">USD Non-Farm Employment C…</span><span class="gev imp-high" title="14:30 The US Employment Situation -- November 2026">· The US Employment Sit…</span></th><th class="gcol"><span class="gt">15:00&ndash;19:00</span><span class="gev imp-medium" title="16:00 Prelim UoM Consumer Sentiment +1 more  (actual 55.7 vs 53.4)">USD Prelim UoM Consumer S…</span></th><th class="gcol day"><span class="gt">day</span></th></tr></thead><tbody><tr><th class="grow"><b>CAD</b>/USD<span class="gq">USD/CAD</span></th><td class="num down">-0.03%<em>-4</em></td><td class="num down">-0.02%<em>-3</em></td><td class="num down">-0.00%<em>-0</em></td><td class="num down">-0.10%<em>-14</em></td><td class="num up">+0.61%<em>+86</em></td><td class="num down">-0.12%<em>-17</em></td><td class="num day up">+0.34%<em>+49</em></td></tr><tr><th class="grow"><b>GBP</b>/USD<span class="gq"></span></th><td class="num up">+0.01%<em>+2</em></td><td class="num down">-0.05%<em>-6</em></td><td class="num down">-0.12%<em>-15</em></td><td class="num down">-0.19%<em>-24</em></td><td class="num up">+0.47%<em>+61</em></td><td class="num up">+0.05%<em>+6</em></td><td class="num day up">+0.19%<em>+24</em></td></tr><tr><th class="grow"><b>EUR</b>/USD<span class="gq"></span></th><td class="num up">+0.05%<em>+6</em></td><td class="num down">-0.05%<em>-5</em></td><td class="num down">-0.02%<em>-2</em></td><td class="num down">-0.04%<em>-5</em></td><td class="num up">+0.29%<em>+31</em></td><td class="num down">-0.08%<em>-8</em></td><td class="num day up">+0.15%<em>+16</em></td></tr><tr><th class="grow"><b>JPY</b>/USD<span class="gq">USD/JPY</span></th><td class="num down">-0.05%<em>-9</em></td><td class="num down">-0.12%<em>-20</em></td><td class="num up">+0.24%<em>+39</em></td><td class="num down">-0.23%<em>-38</em></td><td class="num up">+0.35%<em>+56</em></td><td class="num down">-0.11%<em>-17</em></td><td class="num day up">+0.07%<em>+11</em></td></tr><tr><th class="grow"><b>CHF</b>/USD<span class="gq">USD/CHF</span></th><td class="num down">-0.01%<em>-1</em></td><td class="num down">-0.07%<em>-6</em></td><td class="num up">+0.22%<em>+19</em></td><td class="num down">-0.33%<em>-28</em></td><td class="num up">+0.34%<em>+29</em></td><td class="num down">-0.11%<em>-9</em></td><td class="num day up">+0.04%<em>+3</em></td></tr><tr><th class="grow"><b>SEK</b>/USD<span class="gq">USD/SEK</span></th><td class="num up">+0.10%<em>+99</em></td><td class="num down">-0.09%<em>-95</em></td><td class="num down">-0.15%<em>-152</em></td><td class="num down">-0.45%<em>-474</em></td><td class="num up">+0.59%<em>+610</em></td><td class="num down">-0.04%<em>-39</em></td><td class="num day down">-0.05%<em>-51</em></td></tr><tr><th class="grow"><b>MXN</b>/USD<span class="gq">USD/MXN</span></th><td class="num up">+0.09%<em>+177</em></td><td class="num down">-0.11%<em>-209</em></td><td class="num down">-0.43%<em>-854</em></td><td class="num down">-0.26%<em>-517</em></td><td class="num up">+0.25%<em>+494</em></td><td class="num up">+0.37%<em>+723</em></td><td class="num day down">-0.09%<em>-186</em></td></tr><tr><th class="grow"><b>ZAR</b>/USD<span class="gq">USD/ZAR</span></th><td class="num up">+0.03%<em>+58</em></td><td class="num down">-0.04%<em>-78</em></td><td class="num down">-0.66%<em>-1157</em></td><td class="num up">+0.02%<em>+27</em></td><td class="num up">+0.52%<em>+902</em></td><td class="num up">+0.02%<em>+30</em></td><td class="num day down">-0.13%<em>-219</em></td></tr><tr><th class="grow"><b>NZD</b>/USD<span class="gq"></span></th><td class="num up">+0.02%<em>+1</em></td><td class="num up">+0.02%<em>+1</em></td><td class="num down">-0.19%<em>-10</em></td><td class="num down">-0.34%<em>-18</em></td><td class="num up">+0.40%<em>+21</em></td><td class="num down">-0.10%<em>-5</em></td><td class="num day down">-0.19%<em>-10</em></td></tr><tr><th class="grow"><b>NOK</b>/USD<span class="gq">USD/NOK</span></th><td class="num up">+0.01%<em>+10</em></td><td class="num down">-0.05%<em>-52</em></td><td class="num down">-0.32%<em>-318</em></td><td class="num down">-0.42%<em>-422</em></td><td class="num up">+0.19%<em>+189</em></td><td class="num up">+0.04%<em>+37</em></td><td class="num day down">-0.56%<em>-557</em></td></tr><tr><th class="grow"><b>AUD</b>/USD<span class="gq"></span></th><td class="num up">+0.04%<em>+3</em></td><td class="num up">+0.03%<em>+2</em></td><td class="num down">-0.69%<em>-46</em></td><td class="num down">-0.36%<em>-23</em></td><td class="num up">+0.49%<em>+32</em></td><td class="num down">-0.09%<em>-6</em></td><td class="num day down">-0.57%<em>-38</em></td></tr><tr class="gsep"><th class="grow">not currencies</th><td colspan="7"></td></tr><tr><th class="grow"><b>Gold/USD</b><span class="gq">pips ($0.10)</span></th><td class="num down">-0.48%<em>-179</em></td><td class="num up">+0.01%<em>+3</em></td><td class="num down">-2.36%<em>-880</em></td><td class="num down">-0.14%<em>-51</em></td><td class="num up">+1.88%<em>+683</em></td><td class="num up">+1.47%<em>+546</em></td><td class="num day up">+0.33%<em>+122</em></td></tr><tr><th class="grow"><b>SPX/USD</b><span class="gq">points</span></th><td class="num down">-0.13%<em>-10</em></td><td class="num down">-0.04%<em>-3</em></td><td class="num down">-1.21%<em>-90</em></td><td class="num up">+0.36%<em>+26</em></td><td class="num up">+0.25%<em>+18</em></td><td class="num down">-0.71%<em>-52</em></td><td class="num day down">-1.48%<em>-110</em></td></tr><tr><th class="grow"><b>Brent/USD</b><span class="gq">pips ($0.01)</span></th><td class="num down">-0.94%<em>-98</em></td><td class="num down">-0.01%<em>-1</em></td><td class="num down">-0.55%<em>-57</em></td><td class="num down">-1.23%<em>-127</em></td><td class="num down">-0.26%<em>-27</em></td><td class="num up">+0.31%<em>+31</em></td><td class="num day down">-2.67%<em>-278</em></td></tr><tr><th class="grow"><b>NDX/USD</b><span class="gq">points</span></th><td class="num down">-0.23%<em>-65</em></td><td class="num down">-0.03%<em>-7</em></td><td class="num down">-2.55%<em>-706</em></td><td class="num up">+0.41%<em>+110</em></td><td class="num up">+0.01%<em>+4</em></td><td class="num down">-0.39%<em>-105</em></td><td class="num day down">-2.78%<em>-769</em></td></tr></tbody></table></div>
+
+<h3>Why each currency moved</h3>
+<ul class="drivers"><li><span class="dr-ccy">CAD</span><span class="dr-str up">+0.33%</span><span class="dr-txt">Employment beat (23.9K vs 19.2K) drove CAD stronger 0.179%; it held its range. </span></li><li><span class="dr-ccy">GBP</span><span class="dr-str up">+0.18%</span><span class="dr-txt">No GBP-specific catalyst; it closed at its best, gaining 0.184%. <span class="badge pol-normal">closed at its best</span></span></li><li><span class="dr-ccy">EUR</span><span class="dr-str up">+0.14%</span><span class="dr-txt">No EUR-specific catalyst; it held its range and finished stronger on the day. </span></li><li><span class="dr-ccy">JPY</span><span class="dr-str up">+0.07%</span><span class="dr-txt">No JPY-specific catalyst; selling was rejected and it recovered 68% of the dip. <span class="badge pol-inverted">selling rejected</span><em class="dr-note">sold to -0.14%, recovered 68%</em></span></li><li><span class="dr-ccy">CHF</span><span class="dr-str up">+0.04%</span><span class="dr-txt">No CHF-specific catalyst; attempt rejected, gave back 66% of early gain. <span class="badge pol-inverted">attempt rejected</span><em class="dr-note">led +0.20%, gave back 66%</em></span></li><li><span class="dr-ccy">USD</span><span class="dr-str down">-0.00%</span><span class="dr-txt">Non-Farm Payrolls miss (-6K vs 92K) drove USD impulse -0.460%; recovery left USD -0.003%. <span class="badge pol-inverted">attempt rejected</span><em class="dr-note">led +0.32%, gave back 76%</em></span></li><li><span class="dr-ccy">NZD</span><span class="dr-str down">-0.19%</span><span class="dr-txt">No NZD-specific catalyst; attempt rejected, gave back 95% of early gain. <span class="badge pol-inverted">attempt rejected</span><em class="dr-note">led +0.05%, gave back 95%</em></span></li><li><span class="dr-ccy">AUD</span><span class="dr-str down">-0.57%</span><span class="dr-txt">No AUD-specific catalyst; attempt rejected, gave back 86% and closed weakest at -0.574%. <span class="badge pol-inverted">attempt rejected</span><em class="dr-note">led +0.07%, gave back 86%</em></span></li></ul>
+
+<h2>Crosses &mdash; the day in one line each</h2>
+<p class="sub">Open to close over the window, sorted by size of move. Close-in-range says where in the day&rsquo;s span it finished: near 0 is on the low, near 100 on the high.</p><div class="tw"><table class="crosses"><thead><tr><th>cross</th><th class="num">open</th><th class="num">high</th><th class="num">low</th><th class="num">close</th><th class="num">chg</th><th class="num">pips</th><th class="num">range</th><th class="num">close in range</th></tr></thead><tbody><tr><td class="nowrap"><b>AUD/CAD</b></td><td class="num mono">0.94447</td><td class="num mono">0.94576</td><td class="num mono">0.93518</td><td class="num mono">0.93592</td><td class="num down">-0.91%</td><td class="num down">-86</td><td class="num dim">106</td><td class="num dim">7%</td></tr><tr><td class="nowrap"><b>GBP/AUD</b></td><td class="num mono">1.95813</td><td class="num mono">1.97421</td><td class="num mono">1.95575</td><td class="num mono">1.97302</td><td class="num up">+0.76%</td><td class="num up">+149</td><td class="num dim">185</td><td class="num dim">94%</td></tr><tr><td class="nowrap"><b>EUR/AUD</b></td><td class="num mono">1.63253</td><td class="num mono">1.64821</td><td class="num mono">1.63100</td><td class="num mono">1.64427</td><td class="num up">+0.72%</td><td class="num up">+117</td><td class="num dim">172</td><td class="num dim">77%</td></tr><tr><td class="nowrap"><b>AUD/JPY</b></td><td class="num mono">106.48</td><td class="num mono">106.77</td><td class="num mono">105.53</td><td class="num mono">105.80</td><td class="num down">-0.64%</td><td class="num down">-68</td><td class="num dim">124</td><td class="num dim">21%</td></tr><tr><td class="nowrap"><b>AUD/CHF</b></td><td class="num mono">0.56434</td><td class="num mono">0.56532</td><td class="num mono">0.55958</td><td class="num mono">0.56090</td><td class="num down">-0.61%</td><td class="num down">-34</td><td class="num dim">57</td><td class="num dim">23%</td></tr><tr><td class="nowrap"><b>NZD/CAD</b></td><td class="num mono">0.76897</td><td class="num mono">0.76986</td><td class="num mono">0.76403</td><td class="num mono">0.76496</td><td class="num down">-0.52%</td><td class="num down">-40</td><td class="num dim">58</td><td class="num dim">16%</td></tr><tr><td class="nowrap"><b>AUD/NZD</b></td><td class="num mono">1.22811</td><td class="num mono">1.22947</td><td class="num mono">1.22181</td><td class="num mono">1.22338</td><td class="num down">-0.39%</td><td class="num down">-47</td><td class="num dim">77</td><td class="num dim">20%</td></tr><tr><td class="nowrap"><b>GBP/NZD</b></td><td class="num mono">2.40490</td><td class="num mono">2.41527</td><td class="num mono">2.40191</td><td class="num mono">2.41387</td><td class="num up">+0.37%</td><td class="num up">+90</td><td class="num dim">134</td><td class="num dim">90%</td></tr><tr><td class="nowrap"><b>EUR/NZD</b></td><td class="num mono">2.00502</td><td class="num mono">2.01462</td><td class="num mono">2.00254</td><td class="num mono">2.01165</td><td class="num up">+0.33%</td><td class="num up">+66</td><td class="num dim">121</td><td class="num dim">75%</td></tr><tr><td class="nowrap"><b>CAD/CHF</b></td><td class="num mono">0.59750</td><td class="num mono">0.59993</td><td class="num mono">0.59557</td><td class="num mono">0.59927</td><td class="num up">+0.30%</td><td class="num up">+18</td><td class="num dim">44</td><td class="num dim">85%</td></tr><tr><td class="nowrap"><b>CAD/JPY</b></td><td class="num mono">112.73</td><td class="num mono">113.21</td><td class="num mono">112.57</td><td class="num mono">113.03</td><td class="num up">+0.27%</td><td class="num up">+30</td><td class="num dim">64</td><td class="num dim">72%</td></tr><tr><td class="nowrap"><b>NZD/JPY</b></td><td class="num mono">86.692</td><td class="num mono">86.902</td><td class="num mono">86.335</td><td class="num mono">86.471</td><td class="num down">-0.25%</td><td class="num down">-22</td><td class="num dim">57</td><td class="num dim">24%</td></tr><tr><td class="nowrap"><b>NZD/CHF</b></td><td class="num mono">0.45947</td><td class="num mono">0.46015</td><td class="num mono">0.45747</td><td class="num mono">0.45845</td><td class="num down">-0.22%</td><td class="num down">-10</td><td class="num dim">27</td><td class="num dim">37%</td></tr><tr><td class="nowrap"><b>EUR/CAD</b></td><td class="num mono">1.54194</td><td class="num mono">1.54370</td><td class="num mono">1.53701</td><td class="num mono">1.53902</td><td class="num down">-0.19%</td><td class="num down">-29</td><td class="num dim">67</td><td class="num dim">30%</td></tr><tr><td class="nowrap"><b>GBP/CAD</b></td><td class="num mono">1.84947</td><td class="num mono">1.85067</td><td class="num mono">1.84334</td><td class="num mono">1.84671</td><td class="num down">-0.15%</td><td class="num down">-28</td><td class="num dim">73</td><td class="num dim">46%</td></tr><tr><td class="nowrap"><b>GBP/CHF</b></td><td class="num mono">1.10513</td><td class="num mono">1.10707</td><td class="num mono">1.10176</td><td class="num mono">1.10676</td><td class="num up">+0.15%</td><td class="num up">+16</td><td class="num dim">53</td><td class="num dim">94%</td></tr><tr><td class="nowrap"><b>GBP/JPY</b></td><td class="num mono">208.51</td><td class="num mono">208.89</td><td class="num mono">208.02</td><td class="num mono">208.75</td><td class="num up">+0.12%</td><td class="num up">+24</td><td class="num dim">87</td><td class="num dim">84%</td></tr><tr><td class="nowrap"><b>EUR/CHF</b></td><td class="num mono">0.92136</td><td class="num mono">0.92297</td><td class="num mono">0.91978</td><td class="num mono">0.92236</td><td class="num up">+0.11%</td><td class="num up">+10</td><td class="num dim">32</td><td class="num dim">81%</td></tr><tr><td class="nowrap"><b>EUR/JPY</b></td><td class="num mono">173.84</td><td class="num mono">174.26</td><td class="num mono">173.67</td><td class="num mono">173.97</td><td class="num up">+0.08%</td><td class="num up">+13</td><td class="num dim">59</td><td class="num dim">51%</td></tr><tr><td class="nowrap"><b>EUR/GBP</b></td><td class="num mono">0.83370</td><td class="num mono">0.83616</td><td class="num mono">0.83314</td><td class="num mono">0.83335</td><td class="num down">-0.04%</td><td class="num down">-3</td><td class="num dim">30</td><td class="num dim">7%</td></tr><tr><td class="nowrap"><b>CHF/JPY</b></td><td class="num mono">188.66</td><td class="num mono">189.01</td><td class="num mono">188.50</td><td class="num mono">188.60</td><td class="num down">-0.03%</td><td class="num down">-6</td><td class="num dim">51</td><td class="num dim">21%</td></tr></tbody></table></div>
+
+<h2>Scenarios for the window ahead</h2>
+<div class="scenarios">
+<div class="scen"><div class="scen-h"><span class="scen-p">50%</span><b>Consolidation after NFP</b></div><p>The USD sell-off is mostly digested; majors hold within recent ranges while speakers are unlikely to force a new trend.</p><ul class="trig"><li>BOE Bailey avoids a dovish surprise</li><li>ECB de Cos repeats balanced tone</li><li>VIX stabilizes near 20.464</li></ul><div class="scen-inval"><b>Invalidated if:</b> EUR/USD breaks the 69.2-pip daily range in either direction on a fresh catalyst.</div><div class="tw"><table class="paths"><thead><tr><th>instrument</th><th></th><th class="num">expected</th><th>why</th></tr></thead><tbody><tr><td class="nowrap">EUR/USD</td><td class="dir range">▬</td><td class="num range">+40.0</td><td>Post-NFP EUR/USD range was 69.2 pips; range trade near mid.</td></tr><tr><td class="nowrap">USD/CAD</td><td class="dir range">▬</td><td class="num range">+60.0</td><td>USD/CAD daily range 111.0 pips; after CAD jobs beat, consolidation likely.</td></tr><tr><td class="nowrap">AUD/USD</td><td class="dir range">▬</td><td class="num range">+40.0</td><td>AUD/USD daily range 76.1 pips; no fresh catalyst for a break.</td></tr></tbody></table></div></div>
+<div class="scen"><div class="scen-h"><span class="scen-p">30%</span><b>USD recovery extends</b></div><p>Dollar stabilizes after the initial NFP shock; US yields and risk sentiment support a bounce, pressuring EUR/GBP and commodity FX.</p><ul class="trig"><li>Bailey sounds dovish for GBP</li><li>de Cos highlights downside risks</li><li>VIX remains above 20</li></ul><div class="scen-inval"><b>Invalidated if:</b> EUR/USD trades back above the 56.2-pip NFP up leg high, confirming renewed USD weakness.</div><div class="tw"><table class="paths"><thead><tr><th>instrument</th><th></th><th class="num">expected</th><th>why</th></tr></thead><tbody><tr><td class="nowrap">EUR/USD</td><td class="dir down">▼</td><td class="num down">+30.0</td><td>EUR/USD closed +15.9 pips after a 28.0-pip retracement from high; recovery extends.</td></tr><tr><td class="nowrap">USD/JPY</td><td class="dir up">▲</td><td class="num up">+40.0</td><td>USD/JPY range 78.6 pips; rebound in USD could retrace the NFP drop.</td></tr><tr><td class="nowrap">AUD/USD</td><td class="dir down">▼</td><td class="num down">+30.0</td><td>AUD weakest at -0.574%, attempt rejected; USD recovery adds pressure.</td></tr></tbody></table></div></div>
+<div class="scen"><div class="scen-h"><span class="scen-p">20%</span><b>Risk-off haven bid</b></div><p>Risk appetite deteriorates further; VIX extends its 8.195% jump, safe havens outperform and high-beta FX suffers.</p><ul class="trig"><li>VIX extends above current close 20.464</li><li>Equities or commodities sell off</li><li>Geopolitical headlines escalate</li></ul><div class="scen-inval"><b>Invalidated if:</b> USD/JPY recovers above the 160.676 close, showing no sustained haven demand for JPY.</div><div class="tw"><table class="paths"><thead><tr><th>instrument</th><th></th><th class="num">expected</th><th>why</th></tr></thead><tbody><tr><td class="nowrap">USD/JPY</td><td class="dir down">▼</td><td class="num down">+50.0</td><td>USD/JPY range 78.6 pips; haven demand tends to push USD/JPY lower.</td></tr><tr><td class="nowrap">AUD/USD</td><td class="dir down">▼</td><td class="num down">+40.0</td><td>AUD is weakest major with -0.574% strength; risk-off exacerbates.</td></tr><tr><td class="nowrap">USD/CHF</td><td class="dir down">▼</td><td class="num down">+30.0</td><td>CHF safe-haven bid; USD/CHF daily range 53.7 pips.</td></tr></tbody></table></div></div>
+</div>
+
+<h2>Risks</h2>
+<ul class="risks"><li><b>BOE Gov Bailey speech could reverse GBP strength</b><div>GBP closed at its best +0.184% with no own catalyst; a dovish surprise could unwind that.</div><div class="watch">watch: BOE Gov Bailey Speaks 10:15</div></li><li><b>ECB President-Designate de Cos could shift EUR tone</b><div>EUR strength +0.143% came without own releases; policy clues could add volatility.</div><div class="watch">watch: ECB President-Designate Hernandez de Cos Speaks 14:30</div></li><li><b>Elevated VIX signals fragile risk appetite</b><div>VIX rose 8.195% to 20.464; continued risk-off could hammer AUD/NZD.</div><div class="watch">watch: VIX levels and equity/commodity moves</div></li></ul>
+
+<h2>Calendar ahead &mdash; Fri 19:00 to Mon 19:00 CET</h2>
+<div class="tw"><table class="ahead"><thead><tr><th>time</th><th>ccy</th><th>impact</th><th>event</th><th class="num">forecast</th><th class="num">previous</th></tr></thead><tbody><tr><td class="mono nowrap">10:15</td><td>GBP</td><td><span class="imp imp-medium">Medium</span></td><td>BOE Gov Bailey Speaks</td><td class="num dim">-</td><td class="num dim">-</td></tr><tr><td class="mono nowrap">14:30</td><td>EUR</td><td><span class="imp imp-high">High</span></td><td>ECB President-Designate Hernandez de Cos Speaks</td><td class="num dim">-</td><td class="num dim">-</td></tr></tbody></table></div>
+
+
+<footer>Prices and headlines: ForexFactory Market Data Service (mds-api.forexfactory.com), 15-minute bars; reactions measured on 5-minute bars. Calendar with actuals: ForexFactory week page (safari17_0 profile). Analysis: deepseek-v4-pro.<br>Generated 2026-12-04 22:37 UTC.</footer>
+</div></body></html>

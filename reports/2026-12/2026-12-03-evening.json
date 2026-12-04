@@ -1,0 +1,2166 @@
+{
+ "meta": {
+  "date": "2026-12-03",
+  "edition": "evening",
+  "edition_title": "Daily Recap",
+  "window_label": "full trading day",
+  "sessions": "Asia -> London -> NY morning",
+  "weekend_bridged": false,
+  "hours": 24.0,
+  "start_utc": "2026-12-02T18:00:00+00:00",
+  "end_utc": "2026-12-03T18:00:00+00:00",
+  "start_local": "2026-12-02T19:00:00+01:00",
+  "end_local": "2026-12-03T19:00:00+01:00",
+  "fwd_start_utc": "2026-12-03T18:00:00+00:00",
+  "fwd_end_utc": "2026-12-04T18:00:00+00:00",
+  "generated_utc": "2026-12-04T22:35:55.900169+00:00",
+  "partial": false,
+  "coverage_min": 1440,
+  "instruments_loaded": 38,
+  "instruments_failed": [],
+  "fx_coverage": 1.0,
+  "m5_loaded": 38,
+  "m5_failed": [],
+  "reaction_interval": "M5",
+  "missing_map_cells": [],
+  "source": "ForexFactory MDS (bars, news) + FF calendar week page (actuals)",
+  "calendar": {
+   "degraded": false,
+   "profile": "safari17_0",
+   "with_actual": 91
+  }
+ },
+ "facts": {
+  "window": {
+   "edition": "evening",
+   "covers": "full trading day",
+   "sessions": "Asia -> London -> NY morning",
+   "from_local": "2026-12-02 19:00 CET",
+   "to_local": "2026-12-03 19:00 CET"
+  },
+  "currency_drivers": [
+   {
+    "ccy": "JPY",
+    "rank": 1,
+    "strength_pct": 0.316,
+    "intraday_peak": 0.5,
+    "intraday_trough": -0.009,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "CHF/JPY",
+     "sigma": -2.53
+    }
+   },
+   {
+    "ccy": "USD",
+    "rank": 2,
+    "strength_pct": 0.272,
+    "intraday_peak": 0.28,
+    "intraday_trough": -0.012,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [
+     {
+      "title": "ISM Services PMI",
+      "impact": "Medium",
+      "actual": "55.8",
+      "forecast": "54.6",
+      "polarity": "muted",
+      "note": "basket moved -0.022%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "GBP/USD",
+     "sigma": -4.01
+    }
+   },
+   {
+    "ccy": "CAD",
+    "rank": 3,
+    "strength_pct": 0.041,
+    "intraday_peak": 0.054,
+    "intraday_trough": -0.16,
+    "shape": "closed at its best",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "EUR",
+    "rank": 4,
+    "strength_pct": 0.004,
+    "intraday_peak": 0.067,
+    "intraday_trough": -0.024,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.07%, gave back 68%",
+    "own_releases": [
+     {
+      "title": "ECB President Lagarde Speaks",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "polarity": "muted",
+      "note": "basket moved 0.009%, inside the noise floor"
+     }
+    ],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "EUR/USD",
+     "sigma": -3.01
+    }
+   },
+   {
+    "ccy": "AUD",
+    "rank": 5,
+    "strength_pct": -0.058,
+    "intraday_peak": 0.022,
+    "intraday_trough": -0.393,
+    "shape": "selling rejected",
+    "shape_note": "sold to -0.39%, recovered 81%",
+    "own_releases": [],
+    "most_sensitive_to": null
+   },
+   {
+    "ccy": "CHF",
+    "rank": 6,
+    "strength_pct": -0.074,
+    "intraday_peak": 0.352,
+    "intraday_trough": -0.075,
+    "shape": "attempt rejected",
+    "shape_note": "led +0.35%, gave back 100%",
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "USD/CHF",
+     "sigma": 2.75
+    }
+   },
+   {
+    "ccy": "GBP",
+    "rank": 7,
+    "strength_pct": -0.089,
+    "intraday_peak": 0.009,
+    "intraday_trough": -0.213,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ECB President Lagarde Speaks",
+     "instrument": "GBP/USD",
+     "sigma": -4.01
+    }
+   },
+   {
+    "ccy": "NZD",
+    "rank": 8,
+    "strength_pct": -0.413,
+    "intraday_peak": 0.019,
+    "intraday_trough": -0.435,
+    "shape": "held its range",
+    "shape_note": null,
+    "own_releases": [],
+    "most_sensitive_to": {
+     "event": "ISM Services PMI",
+     "instrument": "NZD/CHF",
+     "sigma": 1.75
+    }
+   }
+  ],
+  "pair_decomposition": [
+   {
+    "pair": "EUR/USD",
+    "move_pct": -0.268,
+    "from_EUR": 0.004,
+    "from_USD": -0.272,
+    "base_share": 0.02
+   },
+   {
+    "pair": "GBP/USD",
+    "move_pct": -0.361,
+    "from_GBP": -0.089,
+    "from_USD": -0.272,
+    "base_share": 0.25
+   },
+   {
+    "pair": "AUD/USD",
+    "move_pct": -0.331,
+    "from_AUD": -0.058,
+    "from_USD": -0.272,
+    "base_share": 0.18
+   },
+   {
+    "pair": "NZD/USD",
+    "move_pct": -0.685,
+    "from_NZD": -0.413,
+    "from_USD": -0.272,
+    "base_share": 0.6
+   },
+   {
+    "pair": "USD/JPY",
+    "move_pct": -0.044,
+    "from_USD": 0.272,
+    "from_JPY": -0.316,
+    "base_share": 0.46
+   },
+   {
+    "pair": "USD/CHF",
+    "move_pct": 0.346,
+    "from_USD": 0.272,
+    "from_CHF": 0.074,
+    "base_share": 0.79
+   },
+   {
+    "pair": "USD/CAD",
+    "move_pct": 0.231,
+    "from_USD": 0.272,
+    "from_CAD": -0.041,
+    "base_share": 0.87
+   },
+   {
+    "pair": "EUR/GBP",
+    "move_pct": 0.093,
+    "from_EUR": 0.004,
+    "from_GBP": 0.089,
+    "base_share": 0.05
+   },
+   {
+    "pair": "EUR/JPY",
+    "move_pct": -0.311,
+    "from_EUR": 0.004,
+    "from_JPY": -0.316,
+    "base_share": 0.01
+   },
+   {
+    "pair": "EUR/CHF",
+    "move_pct": 0.078,
+    "from_EUR": 0.004,
+    "from_CHF": 0.074,
+    "base_share": 0.06
+   },
+   {
+    "pair": "EUR/AUD",
+    "move_pct": 0.063,
+    "from_EUR": 0.004,
+    "from_AUD": 0.058,
+    "base_share": 0.07
+   },
+   {
+    "pair": "EUR/CAD",
+    "move_pct": -0.037,
+    "from_EUR": 0.004,
+    "from_CAD": -0.041,
+    "base_share": 0.1
+   },
+   {
+    "pair": "EUR/NZD",
+    "move_pct": 0.417,
+    "from_EUR": 0.004,
+    "from_NZD": 0.413,
+    "base_share": 0.01
+   },
+   {
+    "pair": "GBP/JPY",
+    "move_pct": -0.404,
+    "from_GBP": -0.089,
+    "from_JPY": -0.316,
+    "base_share": 0.22
+   },
+   {
+    "pair": "GBP/CHF",
+    "move_pct": -0.015,
+    "from_GBP": -0.089,
+    "from_CHF": 0.074,
+    "base_share": 0.55
+   },
+   {
+    "pair": "GBP/AUD",
+    "move_pct": -0.03,
+    "from_GBP": -0.089,
+    "from_AUD": 0.058,
+    "base_share": 0.6
+   },
+   {
+    "pair": "GBP/CAD",
+    "move_pct": -0.13,
+    "from_GBP": -0.089,
+    "from_CAD": -0.041,
+    "base_share": 0.68
+   },
+   {
+    "pair": "GBP/NZD",
+    "move_pct": 0.324,
+    "from_GBP": -0.089,
+    "from_NZD": 0.413,
+    "base_share": 0.18
+   },
+   {
+    "pair": "AUD/JPY",
+    "move_pct": -0.374,
+    "from_AUD": -0.058,
+    "from_JPY": -0.316,
+    "base_share": 0.16
+   },
+   {
+    "pair": "AUD/CHF",
+    "move_pct": 0.015,
+    "from_AUD": -0.058,
+    "from_CHF": 0.074,
+    "base_share": 0.44
+   },
+   {
+    "pair": "AUD/CAD",
+    "move_pct": -0.1,
+    "from_AUD": -0.058,
+    "from_CAD": -0.041,
+    "base_share": 0.59
+   },
+   {
+    "pair": "AUD/NZD",
+    "move_pct": 0.354,
+    "from_AUD": -0.058,
+    "from_NZD": 0.413,
+    "base_share": 0.12
+   },
+   {
+    "pair": "NZD/JPY",
+    "move_pct": -0.728,
+    "from_NZD": -0.413,
+    "from_JPY": -0.316,
+    "base_share": 0.57
+   },
+   {
+    "pair": "NZD/CHF",
+    "move_pct": -0.339,
+    "from_NZD": -0.413,
+    "from_CHF": 0.074,
+    "base_share": 0.85
+   },
+   {
+    "pair": "NZD/CAD",
+    "move_pct": -0.454,
+    "from_NZD": -0.413,
+    "from_CAD": -0.041,
+    "base_share": 0.91
+   },
+   {
+    "pair": "CAD/JPY",
+    "move_pct": -0.274,
+    "from_CAD": 0.041,
+    "from_JPY": -0.316,
+    "base_share": 0.12
+   },
+   {
+    "pair": "CAD/CHF",
+    "move_pct": 0.115,
+    "from_CAD": 0.041,
+    "from_CHF": 0.074,
+    "base_share": 0.36
+   },
+   {
+    "pair": "CHF/JPY",
+    "move_pct": -0.39,
+    "from_CHF": -0.074,
+    "from_JPY": -0.316,
+    "base_share": 0.19
+   }
+  ],
+  "currency_strength_pct": [
+   {
+    "ccy": "JPY",
+    "mean_vs_majors_pct": 0.362
+   },
+   {
+    "ccy": "USD",
+    "mean_vs_majors_pct": 0.312
+   },
+   {
+    "ccy": "CAD",
+    "mean_vs_majors_pct": 0.048
+   },
+   {
+    "ccy": "EUR",
+    "mean_vs_majors_pct": 0.005
+   },
+   {
+    "ccy": "AUD",
+    "mean_vs_majors_pct": -0.067
+   },
+   {
+    "ccy": "CHF",
+    "mean_vs_majors_pct": -0.084
+   },
+   {
+    "ccy": "GBP",
+    "mean_vs_majors_pct": -0.101
+   },
+   {
+    "ccy": "NZD",
+    "mean_vs_majors_pct": -0.47
+   }
+  ],
+  "majors": [
+   {
+    "instrument": "EUR/USD",
+    "close": 1.08115,
+    "chg_pips": -29.0,
+    "chg_pct": -0.268,
+    "range_pips": 37.0,
+    "close_in_range": 0.13,
+    "unit": "pips"
+   },
+   {
+    "instrument": "GBP/USD",
+    "close": 1.2968,
+    "chg_pips": -46.6,
+    "chg_pct": -0.358,
+    "range_pips": 66.2,
+    "close_in_range": 0.23,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/USD",
+    "close": 0.66223,
+    "chg_pips": -21.8,
+    "chg_pct": -0.328,
+    "range_pips": 43.1,
+    "close_in_range": 0.44,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/USD",
+    "close": 0.53918,
+    "chg_pips": -37.0,
+    "chg_pct": -0.682,
+    "range_pips": 42.4,
+    "close_in_range": 0.05,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/JPY",
+    "close": 160.786,
+    "chg_pips": -7.2,
+    "chg_pct": -0.045,
+    "range_pips": 85.8,
+    "close_in_range": 0.7,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CHF",
+    "close": 0.85221,
+    "chg_pips": 29.4,
+    "chg_pct": 0.346,
+    "range_pips": 54.1,
+    "close_in_range": 0.93,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/CAD",
+    "close": 1.42638,
+    "chg_pips": 33.7,
+    "chg_pct": 0.237,
+    "range_pips": 57.9,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   }
+  ],
+  "crosses": [
+   {
+    "instrument": "EUR/CHF",
+    "close": 0.92136,
+    "chg_pips": 7.1,
+    "chg_pct": 0.077,
+    "range_pips": 43.3,
+    "close_in_range": 0.86,
+    "unit": "pips"
+   },
+   {
+    "instrument": "CHF/JPY",
+    "close": 188.662,
+    "chg_pips": -73.6,
+    "chg_pct": -0.389,
+    "range_pips": 86.8,
+    "close_in_range": 0.11,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/NZD",
+    "close": 1.22811,
+    "chg_pips": 43.2,
+    "chg_pct": 0.353,
+    "range_pips": 67.5,
+    "close_in_range": 0.93,
+    "unit": "pips"
+   },
+   {
+    "instrument": "EUR/GBP",
+    "close": 0.8337,
+    "chg_pips": 7.8,
+    "chg_pct": 0.094,
+    "range_pips": 28.1,
+    "close_in_range": 0.4,
+    "unit": "pips"
+   },
+   {
+    "instrument": "AUD/CHF",
+    "close": 0.56434,
+    "chg_pips": 0.9,
+    "chg_pct": 0.016,
+    "range_pips": 48.9,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   },
+   {
+    "instrument": "NZD/CHF",
+    "close": 0.45947,
+    "chg_pips": -15.6,
+    "chg_pct": -0.338,
+    "range_pips": 36.1,
+    "close_in_range": 0.54,
+    "unit": "pips"
+   }
+  ],
+  "beyond_majors": [
+   {
+    "instrument": "USD/SEK",
+    "close": 10.35998,
+    "chg_pips": 383.5,
+    "chg_pct": 0.372,
+    "range_pips": 728.1,
+    "close_in_range": 0.67,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/NOK",
+    "close": 9.85961,
+    "chg_pips": 433.0,
+    "chg_pct": 0.441,
+    "range_pips": 1354.6,
+    "close_in_range": 0.8,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/ZAR",
+    "close": 17.38169,
+    "chg_pips": 305.2,
+    "chg_pct": 0.176,
+    "range_pips": 1410.6,
+    "close_in_range": 0.73,
+    "unit": "pips"
+   },
+   {
+    "instrument": "USD/MXN",
+    "close": 19.70866,
+    "chg_pips": 1454.7,
+    "chg_pct": 0.744,
+    "range_pips": 2198.0,
+    "close_in_range": 0.91,
+    "unit": "pips"
+   }
+  ],
+  "risk_context": [
+   {
+    "instrument": "DXY/USD",
+    "close": 105.019,
+    "chg_pips": 26.0,
+    "chg_pct": 0.248,
+    "range_pips": 33.2,
+    "close_in_range": 0.88,
+    "unit": "points"
+   },
+   {
+    "instrument": "VIX/USD",
+    "close": 18.914,
+    "chg_pips": -25.4,
+    "chg_pct": -1.325,
+    "range_pips": 205.2,
+    "close_in_range": 0.1,
+    "unit": "points"
+   }
+  ],
+  "legs": [
+   {
+    "instrument": "EUR/USD",
+    "from": "19:00",
+    "to": "05:30",
+    "dir": "down",
+    "pips": -27.8,
+    "ret_pct": -0.256,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "05:30",
+    "to": "08:15",
+    "dir": "up",
+    "pips": 11.9,
+    "ret_pct": 0.11,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "08:15",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -11.1,
+    "ret_pct": -0.103,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Rehn: ECB may conclude December rate hike is warran…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "09:00",
+    "to": "12:15",
+    "dir": "up",
+    "pips": 23.3,
+    "ret_pct": 0.215,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Spanish Services PMI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "12:15",
+    "to": "15:30",
+    "dir": "down",
+    "pips": -27.3,
+    "ret_pct": -0.252,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Claims, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "15:30",
+    "to": "16:45",
+    "dir": "up",
+    "pips": 15.1,
+    "ret_pct": 0.14,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Services PMI at 55.8%; November 2026 ISM Services PMI …, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/USD",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -13.7,
+    "ret_pct": -0.127,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "19:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -26.8,
+    "ret_pct": -0.167,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "00:45",
+    "to": "07:15",
+    "dir": "up",
+    "pips": 43.8,
+    "ret_pct": 0.273,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Price Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "07:15",
+    "to": "13:45",
+    "dir": "down",
+    "pips": -74.4,
+    "ret_pct": -0.462,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/JPY",
+    "from": "13:45",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 50.1,
+    "ret_pct": 0.313,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoE's Greene: I am still not convinced that policy is meani… pushed it along (+11.3 in 15 min, 23% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoE's Greene: I am still not convinced that policy is meaningfully restrictive",
+      "ccy": null,
+      "pips": 11.3,
+      "share_of_leg": 0.23
+     }
+    ]
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "19:00",
+    "to": "05:30",
+    "dir": "down",
+    "pips": -57.7,
+    "ret_pct": -0.443,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "05:30",
+    "to": "08:30",
+    "dir": "up",
+    "pips": 18.8,
+    "ret_pct": 0.145,
+    "minutes": 180,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "08:30",
+    "to": "10:00",
+    "dir": "down",
+    "pips": -23.7,
+    "ret_pct": -0.183,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Rehn: ECB may conclude December rate hike is warran…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "10:00",
+    "to": "12:15",
+    "dir": "up",
+    "pips": 33.9,
+    "ret_pct": 0.262,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Final Services PMI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "GBP/USD",
+    "from": "12:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -20.0,
+    "ret_pct": -0.154,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "19:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -7.7,
+    "ret_pct": -0.091,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "00:45",
+    "to": "05:30",
+    "dir": "up",
+    "pips": 37.7,
+    "ret_pct": 0.444,
+    "minutes": 285,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Price Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "05:30",
+    "to": "12:15",
+    "dir": "down",
+    "pips": -44.4,
+    "ret_pct": -0.521,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CHF",
+    "from": "12:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 45.2,
+    "ret_pct": 0.533,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "19:00",
+    "to": "06:00",
+    "dir": "down",
+    "pips": -29.0,
+    "ret_pct": -0.436,
+    "minutes": 660,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "06:00",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 19.3,
+    "ret_pct": 0.292,
+    "minutes": 300,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Rehn: ECB may conclude December rate hike is warran…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "11:00",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -29.0,
+    "ret_pct": -0.437,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Challenger Job Cuts y/y, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/USD",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 16.0,
+    "ret_pct": 0.242,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoE's Greene: I am still not convinced that policy is meani… pushed it along (+3.9 in 15 min, 24% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoE's Greene: I am still not convinced that policy is meaningfully restrictive",
+      "ccy": null,
+      "pips": 3.9,
+      "share_of_leg": 0.24
+     },
+     {
+      "title": "US Services PMI at 55.8%; November 2026 ISM Services PMI Report",
+      "ccy": null,
+      "pips": 2.9,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 52.2,
+    "ret_pct": 0.367,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "09:00",
+    "to": "10:45",
+    "dir": "down",
+    "pips": -27.0,
+    "ret_pct": -0.189,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "10:45",
+    "to": "13:00",
+    "dir": "up",
+    "pips": 24.6,
+    "ret_pct": 0.173,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Challenger Job Cuts y/y, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "13:00",
+    "to": "13:45",
+    "dir": "down",
+    "pips": -20.5,
+    "ret_pct": -0.144,
+    "minutes": 45,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "13:45",
+    "to": "15:15",
+    "dir": "up",
+    "pips": 17.4,
+    "ret_pct": 0.122,
+    "minutes": 90,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Labor Productivity q/q moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/CAD",
+    "from": "15:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -12.4,
+    "ret_pct": -0.087,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoE's Greene: I am still not convinced that policy is meani… pushed it along (-3.3 in 15 min, 27% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoE's Greene: I am still not convinced that policy is meaningfully restrictive",
+      "ccy": null,
+      "pips": -3.3,
+      "share_of_leg": 0.27
+     }
+    ]
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "19:00",
+    "to": "09:00",
+    "dir": "down",
+    "pips": -37.0,
+    "ret_pct": -0.681,
+    "minutes": 840,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "09:00",
+    "to": "11:45",
+    "dir": "up",
+    "pips": 16.0,
+    "ret_pct": 0.297,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Spanish activity growth weakens to six-month low in Novem…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/USD",
+    "from": "11:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -18.2,
+    "ret_pct": -0.336,
+    "minutes": 420,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "19:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -6.0,
+    "ret_pct": -0.065,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "00:45",
+    "to": "07:30",
+    "dir": "up",
+    "pips": 20.0,
+    "ret_pct": 0.217,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Price Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "07:30",
+    "to": "14:15",
+    "dir": "down",
+    "pips": -41.0,
+    "ret_pct": -0.445,
+    "minutes": 405,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/CHF",
+    "from": "14:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 35.2,
+    "ret_pct": 0.384,
+    "minutes": 270,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "19:00",
+    "to": "05:15",
+    "dir": "down",
+    "pips": -69.9,
+    "ret_pct": -0.369,
+    "minutes": 615,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "05:15",
+    "to": "06:30",
+    "dir": "up",
+    "pips": 33.9,
+    "ret_pct": 0.18,
+    "minutes": 75,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "06:30",
+    "to": "08:45",
+    "dir": "down",
+    "pips": -30.2,
+    "ret_pct": -0.16,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "08:45",
+    "to": "12:15",
+    "dir": "up",
+    "pips": 49.0,
+    "ret_pct": 0.26,
+    "minutes": 210,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "CHF/JPY",
+    "from": "12:15",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -59.6,
+    "ret_pct": -0.315,
+    "minutes": 390,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "19:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -14.8,
+    "ret_pct": -0.121,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "00:45",
+    "to": "09:00",
+    "dir": "up",
+    "pips": 66.3,
+    "ret_pct": 0.543,
+    "minutes": 495,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Prices m/m, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "09:00",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -46.0,
+    "ret_pct": -0.374,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/NZD",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 42.0,
+    "ret_pct": 0.343,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but BoE's Greene: I am still not convinced that policy is meani… pushed it along (+10.4 in 15 min, 25% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "BoE's Greene: I am still not convinced that policy is meaningfully restrictive",
+      "ccy": null,
+      "pips": 10.4,
+      "share_of_leg": 0.25
+     }
+    ]
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "19:00",
+    "to": "06:15",
+    "dir": "up",
+    "pips": 17.6,
+    "ret_pct": 0.211,
+    "minutes": 675,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "06:15",
+    "to": "08:45",
+    "dir": "down",
+    "pips": -8.9,
+    "ret_pct": -0.107,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "08:45",
+    "to": "11:00",
+    "dir": "up",
+    "pips": 13.9,
+    "ret_pct": 0.167,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Spanish Services PMI, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "11:00",
+    "to": "16:15",
+    "dir": "down",
+    "pips": -17.6,
+    "ret_pct": -0.211,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Challenger Report: November 2026 Job Cut Plans Rise 71%, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "EUR/GBP",
+    "from": "16:15",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 3.8,
+    "ret_pct": 0.046,
+    "minutes": 150,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item EIA: US gas inventories down by 24 billion cubic feet, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "19:00",
+    "to": "00:45",
+    "dir": "down",
+    "pips": -13.4,
+    "ret_pct": -0.237,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "00:45",
+    "to": "08:45",
+    "dir": "up",
+    "pips": 17.7,
+    "ret_pct": 0.314,
+    "minutes": 480,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Price Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "08:45",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -46.0,
+    "ret_pct": -0.815,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "AUD/CHF",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 42.8,
+    "ret_pct": 0.764,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "19:00",
+    "to": "13:00",
+    "dir": "down",
+    "pips": -34.3,
+    "ret_pct": -0.744,
+    "minutes": 1080,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "NZD/CHF",
+    "from": "13:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 19.1,
+    "ret_pct": 0.417,
+    "minutes": 345,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "19:00",
+    "to": "05:30",
+    "dir": "up",
+    "pips": 494.5,
+    "ret_pct": 0.479,
+    "minutes": 630,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "05:30",
+    "to": "08:15",
+    "dir": "down",
+    "pips": -241.4,
+    "ret_pct": -0.233,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "08:15",
+    "to": "10:00",
+    "dir": "up",
+    "pips": 250.5,
+    "ret_pct": 0.242,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's Rehn: ECB may conclude December rate hike is warran…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "10:00",
+    "to": "12:15",
+    "dir": "down",
+    "pips": -215.3,
+    "ret_pct": -0.208,
+    "minutes": 135,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item EZ: Activity growth sustained despite stagnant demand and…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "12:15",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 301.1,
+    "ret_pct": 0.291,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Unemployment Claims, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/SEK",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -199.1,
+    "ret_pct": -0.192,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Services PMI at 55.8%; November 2026 ISM Services PMI Re… pushed it along (-35.1 in 15 min, 18% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Services PMI at 55.8%; November 2026 ISM Services PMI Report",
+      "ccy": null,
+      "pips": -35.1,
+      "share_of_leg": 0.18
+     }
+    ]
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "19:00",
+    "to": "23:15",
+    "dir": "down",
+    "pips": -557.0,
+    "ret_pct": -0.568,
+    "minutes": 255,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "23:15",
+    "to": "15:00",
+    "dir": "up",
+    "pips": 1263.4,
+    "ret_pct": 1.295,
+    "minutes": 945,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/NOK",
+    "from": "15:00",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -253.9,
+    "ret_pct": -0.257,
+    "minutes": 225,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "No single trigger started this leg, but US Services PMI at 55.8%; November 2026 ISM Services PMI Re… pushed it along (-82.6 in 15 min, 33% of the move).",
+    "in_leg_drivers": [
+     {
+      "title": "US Services PMI at 55.8%; November 2026 ISM Services PMI Report",
+      "ccy": null,
+      "pips": -82.6,
+      "share_of_leg": 0.33
+     }
+    ]
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "19:00",
+    "to": "09:45",
+    "dir": "up",
+    "pips": 603.2,
+    "ret_pct": 0.348,
+    "minutes": 885,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "09:45",
+    "to": "11:30",
+    "dir": "down",
+    "pips": -1141.1,
+    "ret_pct": -0.656,
+    "minutes": 105,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item The USD/JPY currency pair experiences a decline, reversin… moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "11:30",
+    "to": "16:45",
+    "dir": "up",
+    "pips": 1246.5,
+    "ret_pct": 0.721,
+    "minutes": 315,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/ZAR",
+    "from": "16:45",
+    "to": "18:45",
+    "dir": "down",
+    "pips": -322.6,
+    "ret_pct": -0.185,
+    "minutes": 120,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nothing on the wire; flow or a technical level, not news.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "19:00",
+    "to": "23:00",
+    "dir": "down",
+    "pips": -215.4,
+    "ret_pct": -0.11,
+    "minutes": 240,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "USD/MXN",
+    "from": "23:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1952.8,
+    "ret_pct": 1.001,
+    "minutes": 1185,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "19:00",
+    "to": "22:15",
+    "dir": "up",
+    "pips": 66.2,
+    "ret_pct": 0.626,
+    "minutes": 195,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "22:15",
+    "to": "16:00",
+    "dir": "down",
+    "pips": -305.7,
+    "ret_pct": -2.873,
+    "minutes": 1065,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ANZ Commodity Price Index, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Brent/USD",
+    "from": "16:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 93.7,
+    "ret_pct": 0.907,
+    "minutes": 165,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item US Services PMI at 55.8%; November 2026 ISM Services PMI … moved price the other way.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "19:00",
+    "to": "01:00",
+    "dir": "down",
+    "pips": -128.8,
+    "ret_pct": -0.353,
+    "minutes": 360,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing…, too weak to own the move.",
+    "in_leg_drivers": []
+   },
+   {
+    "instrument": "Gold/USD",
+    "from": "01:00",
+    "to": "18:45",
+    "dir": "up",
+    "pips": 1100.7,
+    "ret_pct": 3.024,
+    "minutes": 1065,
+    "cause": null,
+    "cause_ccy": null,
+    "confidence": "none",
+    "note": "Nearest item Japan Finance Minister Katayama held an online meeting wi…, too weak to own the move.",
+    "in_leg_drivers": []
+   }
+  ],
+  "event_reactions": [
+   {
+    "time": "10:00",
+    "ccy": "EUR",
+    "impact": "Medium",
+    "event": "ECB President Lagarde Speaks",
+    "actual": null,
+    "forecast": null,
+    "previous": null,
+    "polarity": "muted",
+    "polarity_note": "basket moved 0.009%, inside the noise floor",
+    "own_ccy_impulse_pct": 0.009,
+    "top_movers": [
+     {
+      "instrument": "GBP/USD",
+      "pct": -0.076,
+      "pips": -9.9,
+      "unit": "pips",
+      "sigma": -4.01
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": -0.056,
+      "pips": -6.1,
+      "unit": "pips",
+      "sigma": -3.01
+     },
+     {
+      "instrument": "USD/CHF",
+      "pct": 0.079,
+      "pips": 6.7,
+      "unit": "pips",
+      "sigma": 2.75
+     },
+     {
+      "instrument": "Brent/USD",
+      "pct": -0.26,
+      "pips": -27.3,
+      "unit": "pips ($0.01)",
+      "sigma": -2.57
+     },
+     {
+      "instrument": "CHF/JPY",
+      "pct": -0.061,
+      "pips": -11.6,
+      "unit": "pips",
+      "sigma": -2.53
+     },
+     {
+      "instrument": "USD/SEK",
+      "pct": 0.059,
+      "pips": 61.3,
+      "unit": "pips",
+      "sigma": 2.18
+     }
+    ]
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "ISM Services PMI",
+    "actual": "55.8",
+    "forecast": "54.6",
+    "previous": "54.5",
+    "polarity": "muted",
+    "polarity_note": "basket moved -0.022%, inside the noise floor",
+    "own_ccy_impulse_pct": -0.022,
+    "top_movers": [
+     {
+      "instrument": "USD/SEK",
+      "pct": -0.062,
+      "pips": -63.9,
+      "unit": "pips",
+      "sigma": -2.27
+     },
+     {
+      "instrument": "GBP/USD",
+      "pct": 0.042,
+      "pips": 5.4,
+      "unit": "pips",
+      "sigma": 2.19
+     },
+     {
+      "instrument": "EUR/CHF",
+      "pct": 0.038,
+      "pips": 3.5,
+      "unit": "pips",
+      "sigma": 2.0
+     },
+     {
+      "instrument": "EUR/USD",
+      "pct": 0.037,
+      "pips": 4.0,
+      "unit": "pips",
+      "sigma": 1.98
+     },
+     {
+      "instrument": "NZD/CHF",
+      "pct": 0.048,
+      "pips": 2.2,
+      "unit": "pips",
+      "sigma": 1.75
+     },
+     {
+      "instrument": "USD/MXN",
+      "pct": -0.055,
+      "pips": -107.2,
+      "unit": "pips",
+      "sigma": -1.57
+     }
+    ]
+   }
+  ],
+  "headline_count": 26,
+  "top_headlines": [
+   {
+    "time": "09:45",
+    "impact": "high",
+    "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59"
+   },
+   {
+    "time": "15:30",
+    "impact": "high",
+    "title": "Japan Finance Minister Katayama held an online meeting with US Treasury Secretary Bessent"
+   },
+   {
+    "time": "15:30",
+    "impact": "medium",
+    "title": "BoE's Greene: I am still not convinced that policy is meaningfully restrictive"
+   },
+   {
+    "time": "16:00",
+    "impact": "medium",
+    "title": "US Services PMI at 55.8%; November 2026 ISM Services PMI Report"
+   },
+   {
+    "time": "19:00",
+    "impact": "low",
+    "title": "ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing A Broad And Effective Monetary Policy Toolkit"
+   },
+   {
+    "time": "22:15",
+    "impact": "low",
+    "title": "US Trade Rep Greer: Right now, the average tariff on China is about 25%"
+   },
+   {
+    "time": "01:00",
+    "impact": "low",
+    "title": "ANZ Commodity Price Index"
+   },
+   {
+    "time": "01:30",
+    "impact": "low",
+    "title": "AU: International Trade in Goods, October 2026"
+   },
+   {
+    "time": "02:45",
+    "impact": "low",
+    "title": "China: Growth in services new business slows in November"
+   },
+   {
+    "time": "04:30",
+    "impact": "low",
+    "title": "Auction Result of 10-Year JGBs on December 3, 2026"
+   },
+   {
+    "time": "08:45",
+    "impact": "low",
+    "title": "ECB's Rehn: ECB may conclude December rate hike is warranted"
+   },
+   {
+    "time": "09:15",
+    "impact": "low",
+    "title": "Spanish activity growth weakens to six-month low in November"
+   }
+  ],
+  "calendar_ahead": [
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Employment Change",
+    "forecast": "19.2K",
+    "previous": "-4.7K"
+   },
+   {
+    "time": "14:30",
+    "ccy": "CAD",
+    "impact": "High",
+    "event": "Unemployment Rate",
+    "forecast": "6.7%",
+    "previous": "6.7%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Average Hourly Earnings m/m",
+    "forecast": "0.3%",
+    "previous": "0.4%"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Non-Farm Employment Change",
+    "forecast": "92K",
+    "previous": "165K"
+   },
+   {
+    "time": "14:30",
+    "ccy": "USD",
+    "impact": "High",
+    "event": "Unemployment Rate",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Consumer Sentiment",
+    "forecast": "53.4",
+    "previous": "51.0"
+   },
+   {
+    "time": "16:00",
+    "ccy": "USD",
+    "impact": "Medium",
+    "event": "Prelim UoM Inflation Expectations",
+    "forecast": null,
+    "previous": "4.3%"
+   }
+  ]
+ },
+ "analysis": {
+  "session_summary": "The full-day tape was dominated by broad USD strength that left the dollar at its best despite a muted ISM Services beat; JPY was the strongest major and held its range, while NZD was the weakest. EUR/USD chopped in a 37-pip band with no leg attributed to a catalyst, and GBP/USD fell 46.6 pips as both GBP and USD contributed. Risk gauges were mixed: DXY rose 0.248% to 105.019 while VIX fell 1.325% to 18.914, leaving flows rather than clear catalysts in charge.",
+  "themes": [
+   {
+    "theme": "USD strength with muted catalyst",
+    "evidence": "USD closed at its best (+0.272%) and DXY gained 0.248% even though ISM Services beat was inside the noise floor.",
+    "currencies": [
+     "USD",
+     "EUR",
+     "GBP"
+    ]
+   },
+   {
+    "theme": "JPY resilience",
+    "evidence": "JPY strength_pct 0.316% held its range and USD/JPY closed only -0.045% despite USD firmness; CHF/JPY fell -0.389%.",
+    "currencies": [
+     "JPY",
+     "CHF",
+     "USD"
+    ]
+   },
+   {
+    "theme": "NZD underperformance",
+    "evidence": "NZD strength_pct -0.413% was the weakest; NZD/USD closed -0.682% near the bottom of its range.",
+    "currencies": [
+     "NZD",
+     "USD",
+     "AUD"
+    ]
+   },
+   {
+    "theme": "Event reactions reveal crowded USD longs",
+    "evidence": "Lagarde's muted event produced GBP/USD sigma -4.01 and EUR/USD sigma -3.01; ISM beat failed to lift USD.",
+    "currencies": [
+     "USD",
+     "EUR",
+     "GBP"
+    ]
+   }
+  ],
+  "currency_drivers": {
+   "USD": "Closed at its best; ISM Services beat was muted inside noise, so no own catalyst owned the move.",
+   "EUR": "Lagarde was noise (basket +0.009%); an early bid was rejected, leaving EUR flat.",
+   "JPY": "No own catalyst; strength held its range, making it the strongest major.",
+   "GBP": "No catalyst; held a tight range and closed slightly softer.",
+   "AUD": "No catalyst; initial selling was rejected, recovering 81% of its dip.",
+   "CAD": "No own releases; closed at its best on broad USD strength, minimal independent move.",
+   "CHF": "No catalyst; early bid of +0.35% was fully rejected, ending soft.",
+   "NZD": "No catalyst; weakest major, holding its range but bearing broad USD pressure."
+  },
+  "leg_notes": {
+   "EUR/USD": "EUR/USD chopped through seven uncaused legs inside a 37-pip range, with flat EUR overwhelmed by +0.272% USD strength to close -29 pips."
+  },
+  "polarity_reads": [
+   {
+    "event": "ECB President Lagarde Speaks",
+    "read": "The muted EUR basket masked outsized USD buying against EUR and GBP, suggesting European longs were crowded and unwound on any non-dovish cue."
+   },
+   {
+    "event": "ISM Services PMI",
+    "read": "The strong 55.8 beat produced a muted USD impulse and EUR/USD, GBP/USD ticked up, implying USD longs were already saturated and prone to profit-taking."
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "USD strength extends after payrolls",
+    "probability": 0.45,
+    "thesis": "USD closed at its best and DXY +0.248%; a solid NFP near 92K or stronger confirms USD uptrend, while ISM already showed services strength.",
+    "triggers": [
+     "NFP >= 92K",
+     "Average hourly earnings >= 0.3%"
+    ],
+    "invalidation": "NFP below 70K or UoM sentiment drops below 53.4.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "down",
+      "magnitude_pips": 30,
+      "rationale": "USD strength dominates; EUR flat after Lagarde rejection."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "down",
+      "magnitude_pips": 40,
+      "rationale": "GBP soft; USD best, payrolls support."
+     },
+     {
+      "instrument": "USD/CHF",
+      "direction": "up",
+      "magnitude_pips": 35,
+      "rationale": "USD strength and CHF bid rejected."
+     },
+     {
+      "instrument": "USD/CAD",
+      "direction": "up",
+      "magnitude_pips": 30,
+      "rationale": "USD strength outweighs CAD jobs unless very strong."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 40,
+      "rationale": "NZD weakest, USD strength compounds."
+     }
+    ]
+   },
+   {
+    "name": "Payrolls disappoint and USD reverses",
+    "probability": 0.3,
+    "thesis": "Saturated USD longs after muted ISM beat are vulnerable; weak US jobs/wages trigger profit-taking, lifting EUR, GBP and NZD.",
+    "triggers": [
+     "NFP < 70K",
+     "Average hourly earnings <= 0.2%"
+    ],
+    "invalidation": "NFP > 120K and wages >= 0.3%.",
+    "pair_paths": [
+     {
+      "instrument": "EUR/USD",
+      "direction": "up",
+      "magnitude_pips": 40,
+      "rationale": "USD retreats from best; EUR flat to higher."
+     },
+     {
+      "instrument": "GBP/USD",
+      "direction": "up",
+      "magnitude_pips": 50,
+      "rationale": "GBP recovers from -0.089% softness."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "up",
+      "magnitude_pips": 50,
+      "rationale": "Short covering in weakest major."
+     },
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 50,
+      "rationale": "US yields fall; JPY strength extends."
+     }
+    ]
+   },
+   {
+    "name": "JPY-led risk-off carry unwind",
+    "probability": 0.25,
+    "thesis": "JPY strongest major held range and CHF/JPY already slid; any risk-negative headline or US-Japan friction triggers broader carry unwind.",
+    "triggers": [
+     "USD/JPY breaks below 160.50",
+     "VIX > 19.5",
+     "Japan-US finance headlines escalate"
+    ],
+    "invalidation": "USD/JPY recovers above 161.00 and VIX falls below 18.",
+    "pair_paths": [
+     {
+      "instrument": "USD/JPY",
+      "direction": "down",
+      "magnitude_pips": 80,
+      "rationale": "JPY strength outruns USD even if USD firm."
+     },
+     {
+      "instrument": "CHF/JPY",
+      "direction": "down",
+      "magnitude_pips": 100,
+      "rationale": "CHF soft and JPY strong, CHF/JPY already -0.389%."
+     },
+     {
+      "instrument": "AUD/JPY",
+      "direction": "down",
+      "magnitude_pips": 80,
+      "rationale": "Carry unwinds hit high-beta AUD."
+     },
+     {
+      "instrument": "NZD/USD",
+      "direction": "down",
+      "magnitude_pips": 40,
+      "rationale": "Risk-off compounds NZD weakness."
+     }
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "risk": "US NFP miss",
+    "why_it_matters": "USD closed at its best on muted data; a weak print could unwind crowded long USD positions.",
+    "watch": "14:30 NFP forecast 92K vs prior 165K; average hourly earnings 0.3%."
+   },
+   {
+    "risk": "CAD employment",
+    "why_it_matters": "CAD had no independent catalyst and closed at best; strong jobs could move USD/CAD sharply.",
+    "watch": "14:30 CAD Employment Change 19.2K vs -4.7K; Unemployment Rate 6.7%."
+   },
+   {
+    "risk": "UoM inflation expectations",
+    "why_it_matters": "High prior 4.3% can alter Fed expectations and dollar direction.",
+    "watch": "16:00 Prelim UoM Inflation Expectations prior 4.3%."
+   },
+   {
+    "risk": "Japan-US currency talks",
+    "why_it_matters": "JPY strength is strong and USD/JPY range held; verbal intervention can spark sharp JPY move.",
+    "watch": "Japan Finance Minister Katayama and US Treasury Secretary Bessent headlines, USD/JPY 160.50/161.00."
+   }
+  ],
+  "calendar_ahead_note": "Ahead, US NFP (92K forecast vs 165K prior), average hourly earnings, and CAD jobs at 14:30 can reprice USD and CAD; later UoM sentiment/inflation expectations add event risk to a dollar already at its best.",
+  "_model": "deepseek-v4-pro",
+  "_usage": {
+   "prompt_tokens": 17280,
+   "completion_tokens": 9011,
+   "total_tokens": 26291,
+   "prompt_tokens_details": {
+    "cached_tokens": 640
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6862
+   },
+   "prompt_cache_hit_tokens": 640,
+   "prompt_cache_miss_tokens": 16640
+  }
+ }
+}
